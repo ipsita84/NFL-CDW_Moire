@@ -1,0 +1,1291 @@
+Rc files read:
+  NONE
+Latexmk: This is Latexmk, John Collins, 27 Dec. 2024. Version 4.86a.
+Latexmk: Changing directory to './'
+No existing .aux file, so I'll make a simple one, and require run of *latex.
+Latexmk: applying rule 'pdflatex'...
+Rule 'pdflatex':  Reasons for rerun
+Category 'other':
+  Rerun of 'pdflatex' forced or previously required:
+    Reason or flag: 'Initial setup'
+
+------------
+Run number 1 of rule 'pdflatex'
+------------
+------------
+Running 'pdflatex  -interaction=nonstopmode -recorder -output-directory="/tmp/tmpblsa475z"  "arxiv_moire.tex"'
+------------
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025/TeX Live for SUSE Linux) (preloaded format=pdflatex)
+ restricted \write18 enabled.
+entering extended mode
+(./arxiv_moire.tex
+LaTeX2e <2024-11-01> patch level 2
+L3 programming layer <2025-01-18>
+(/usr/share/texmf/tex/latex/revtex/revtex4-2.cls
+Document Class: revtex4-2 2022/06/05 4.2f (https://journals.aps.org/revtex/ for
+ documentation)
+ltxutil[2022/06/05 4.2f utilities package (portions licensed from W. E. Baxter 
+web at superscript.com)]
+ltxfront[2022/06/05 4.2f frontmatter package (AO,DPC,MD)]
+ltxgrid[2022/06/05 4.2f page grid package (portions licensed from W. E. Baxter 
+web at superscript.com)]
+(/usr/share/texmf/tex/latex/revtex/aps4-2.rtx)
+(/usr/share/texmf/tex/latex/revtex/aps10pt4-2.rtx)
+(/usr/share/texmf/tex/latex/textcase/textcase.sty)
+(/usr/share/texmf/tex/latex/url/url.sty)
+(/usr/share/texmf/tex/latex/natbib/natbib.sty)
+(/usr/share/texmf/tex/latex/revtex/revsymb4-2.sty))
+(/usr/share/texmf/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(/usr/share/texmf/tex/latex/amsmath/amstext.sty
+(/usr/share/texmf/tex/latex/amsmath/amsgen.sty))
+(/usr/share/texmf/tex/latex/amsmath/amsbsy.sty)
+(/usr/share/texmf/tex/latex/amsmath/amsopn.sty))
+(/usr/share/texmf/tex/latex/amsfonts/amssymb.sty
+(/usr/share/texmf/tex/latex/amsfonts/amsfonts.sty))
+(/usr/share/texmf/tex/latex/comment/comment.sty Excluding comment 'comment')
+(/usr/share/texmf/tex/generic/babel/babel.sty
+(/usr/share/texmf/tex/generic/babel/txtbabel.def)
+(/usr/share/texmf/tex/generic/babel-english/english.ldf))
+(/usr/share/texmf/tex/generic/babel/locale/en/babel-english.tex)
+(/usr/share/texmf/tex/latex/graphics/graphicx.sty
+(/usr/share/texmf/tex/latex/graphics/keyval.sty)
+(/usr/share/texmf/tex/latex/graphics/graphics.sty
+(/usr/share/texmf/tex/latex/graphics/trig.sty)
+(/usr/share/texmf/tex/latex/graphics-cfg/graphics.cfg)
+(/usr/share/texmf/tex/latex/graphics-def/pdftex.def)))
+(/usr/share/texmf/tex/latex/graphics/color.sty
+(/usr/share/texmf/tex/latex/graphics-cfg/color.cfg)
+(/usr/share/texmf/tex/latex/graphics/mathcolor.ltx))
+(/usr/share/texmf/tex/latex/xcolor/xcolor.sty
+(/usr/share/texmf/tex/latex/graphics-cfg/color.cfg)
+(/usr/share/texmf/tex/latex/graphics/mathcolor.ltx))
+(/usr/share/texmf/tex/latex/chngcntr/chngcntr.sty)
+(/usr/share/texmf/tex/latex/units/nicefrac.sty
+(/usr/share/texmf/tex/latex/base/ifthen.sty))
+(/usr/share/texmf/tex/latex/multirow/multirow.sty)
+(/usr/share/texmf/tex/latex/subfigure/subfigure.sty
+****************************************
+* Local config file subfigure.cfg used *
+****************************************
+(/usr/share/texmf/tex/latex/subfigure/subfigure.cfg))
+(/usr/share/texmf/tex/latex/bbold/bbold.sty)
+(/usr/share/texmf/tex/latex/float/float.sty)
+(/usr/share/texmf/tex/latex/carlisle/slashed.sty)
+(/usr/share/texmf/tex/latex/tools/dcolumn.sty
+(/usr/share/texmf/tex/latex/tools/array.sty))
+(/usr/share/texmf/tex/latex/base/latexsym.sty)
+(/usr/share/texmf/tex/latex/colortbl/colortbl.sty)
+(/usr/share/texmf/tex/latex/psfrag/psfrag.sty)
+(/usr/share/texmf/tex/latex/bbm-macros/bbm.sty)
+(/usr/share/texmf/tex/latex/tools/bm.sty)
+(/usr/share/texmf/tex/latex/physics/physics.sty
+(/usr/share/texmf/tex/latex/l3packages/xparse/xparse.sty
+(/usr/share/texmf/tex/latex/l3kernel/expl3.sty
+(/usr/share/texmf/tex/latex/l3backend/l3backend-pdftex.def))))
+(/usr/share/texmf/tex/latex/titlesec/titlesec.sty)
+(/usr/share/texmf/tex/latex/doublestroke/dsfont.sty)
+(/usr/share/texmf/tex/latex/geometry/geometry.sty
+(/usr/share/texmf/tex/generic/iftex/ifvtex.sty
+(/usr/share/texmf/tex/generic/iftex/iftex.sty)))
+(/usr/share/texmf/tex/latex/hyperref/hyperref.sty
+(/usr/share/texmf/tex/latex/kvsetkeys/kvsetkeys.sty)
+(/usr/share/texmf/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+(/usr/share/texmf/tex/generic/pdfescape/pdfescape.sty
+(/usr/share/texmf/tex/generic/ltxcmds/ltxcmds.sty)
+(/usr/share/texmf/tex/generic/pdftexcmds/pdftexcmds.sty
+(/usr/share/texmf/tex/generic/infwarerr/infwarerr.sty)))
+(/usr/share/texmf/tex/latex/hycolor/hycolor.sty)
+(/usr/share/texmf/tex/latex/hyperref/nameref.sty
+(/usr/share/texmf/tex/latex/refcount/refcount.sty)
+(/usr/share/texmf/tex/generic/gettitlestring/gettitlestring.sty
+(/usr/share/texmf/tex/latex/kvoptions/kvoptions.sty))
+
+Package nameref Warning: The definition of \label has changed! 
+(nameref)                Check your packages! 
+(nameref)                Replacing it with the kernel definition on input line 
+149.
+
+) (/usr/share/texmf/tex/latex/etoolbox/etoolbox.sty)
+(/usr/share/texmf/tex/generic/stringenc/stringenc.sty)
+(/usr/share/texmf/tex/latex/hyperref/pd1enc.def)
+(/usr/share/texmf/tex/generic/intcalc/intcalc.sty)
+(/usr/share/texmf/tex/latex/hyperref/puenc.def)
+(/usr/share/texmf/tex/generic/bitset/bitset.sty
+(/usr/share/texmf/tex/generic/bigintcalc/bigintcalc.sty))
+(/usr/share/texmf/tex/latex/base/atbegshi-ltx.sty))
+(/usr/share/texmf/tex/latex/hyperref/hpdftex.def
+(/usr/share/texmf/tex/latex/base/atveryend-ltx.sty)
+(/usr/share/texmf/tex/latex/rerunfilecheck/rerunfilecheck.sty
+(/usr/share/texmf/tex/generic/uniquecounter/uniquecounter.sty)))
+
+Class revtex4-2 Warning: Repair the float package.
+
+(/tmp/tmpblsa475z/arxiv_moire.aux)
+(/usr/share/texmf/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (/usr/share/texmf/tex/latex/epstopdf-pkg/epstopdf-base.sty
+(/usr/share/texmf/tex/latex/latexconfig/epstopdf-sys.cfg))
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+(./arxiv_moire.out) (./arxiv_moire.out)
+(/usr/share/texmf/tex/latex/amsfonts/umsa.fd)
+(/usr/share/texmf/tex/latex/amsfonts/umsb.fd)
+(/usr/share/texmf/tex/latex/base/ulasy.fd) (./arxiv_moire.toc
+Overfull \hbox (10.8889pt too wide) detected at line 5
+ \OT1/cmr/m/n/10 I.
+
+Overfull \hbox (5.00002pt too wide) detected at line 5
+ \OT1/cmr/m/n/10 1
+
+Overfull \hbox (14.7778pt too wide) detected at line 6
+ \OT1/cmr/m/n/10 II.
+
+Overfull \hbox (5.00002pt too wide) detected at line 6
+ \OT1/cmr/m/n/10 2
+
+Overfull \hbox (18.6667pt too wide) detected at line 7
+ \OT1/cmr/m/n/10 III.
+
+Overfull \hbox (5.00002pt too wide) detected at line 7
+ \OT1/cmr/m/n/10 4
+
+Overfull \hbox (14.7778pt too wide) detected at line 8
+ \OT1/cmr/m/n/10 A.
+
+Overfull \hbox (5.00002pt too wide) detected at line 8
+ \OT1/cmr/m/n/10 4
+
+Overfull \hbox (14.36115pt too wide) detected at line 9
+ \OT1/cmr/m/n/10 B.
+
+Overfull \hbox (5.00002pt too wide) detected at line 9
+ \OT1/cmr/m/n/10 5
+
+Overfull \hbox (18.38892pt too wide) detected at line 10
+ \OT1/cmr/m/n/10 IV.
+
+Overfull \hbox (5.00002pt too wide) detected at line 10
+ \OT1/cmr/m/n/10 6
+
+Overfull \hbox (14.7778pt too wide) detected at line 12
+ \OT1/cmr/m/n/10 A.
+
+Overfull \hbox (5.00002pt too wide) detected at line 12
+ \OT1/cmr/m/n/10 7
+
+Overfull \hbox (14.36115pt too wide) detected at line 13
+ \OT1/cmr/m/n/10 B.
+
+Overfull \hbox (5.00002pt too wide) detected at line 13
+ \OT1/cmr/m/n/10 7
+
+Overfull \hbox (14.50002pt too wide) detected at line 14
+ \OT1/cmr/m/n/10 C.
+
+Overfull \hbox (5.00002pt too wide) detected at line 14
+ \OT1/cmr/m/n/10 9
+
+Overfull \hbox (12.2778pt too wide) detected at line 15
+ \OT1/cmr/m/n/10 1.
+
+Overfull \hbox (10.00003pt too wide) detected at line 15
+ \OT1/cmr/m/n/10 10
+
+Overfull \hbox (12.2778pt too wide) detected at line 16
+ \OT1/cmr/m/n/10 2.
+
+Overfull \hbox (10.00003pt too wide) detected at line 16
+ \OT1/cmr/m/n/10 10
+
+Overfull \hbox (14.91669pt too wide) detected at line 17
+ \OT1/cmr/m/n/10 D.
+
+Overfull \hbox (10.00003pt too wide) detected at line 17
+ \OT1/cmr/m/n/10 11
+
+Overfull \hbox (10.00003pt too wide) detected at line 18
+ \OT1/cmr/m/n/10 12
+)
+! Undefined control sequence.
+l.72 \dfkgljdflkgj
+                  
+
+Package natbib Warning: Citation `andrei2020graphene' on page 1 undefined on in
+put line 74.
+
+
+Package natbib Warning: Citation `andrei2021marvels' on page 1 undefined on inp
+ut line 74.
+
+
+Package natbib Warning: Citation `mak2022semiconductor' on page 1 undefined on 
+input line 74.
+
+
+Package natbib Warning: Citation `bistritzer2011moire' on page 1 undefined on i
+nput line 74.
+
+
+Package natbib Warning: Citation `cao2018unconventional' on page 1 undefined on
+ input line 74.
+
+
+Package natbib Warning: Citation `cao2018correlated' on page 1 undefined on inp
+ut line 74.
+
+
+Package natbib Warning: Citation `regan2020mott' on page 1 undefined on input l
+ine 74.
+
+
+Package natbib Warning: Citation `xu2020correlated' on page 1 undefined on inpu
+t line 74.
+
+
+Package natbib Warning: Citation `tang2020simulation' on page 1 undefined on in
+put line 74.
+
+
+Package natbib Warning: Citation `li2021quantum' on page 1 undefined on input l
+ine 74.
+
+
+Package natbib Warning: Citation `xie2021fractional' on page 1 undefined on inp
+ut line 74.
+
+
+Package natbib Warning: Citation `park2023observation' on page 1 undefined on i
+nput line 74.
+
+
+Package natbib Warning: Citation `zeng2023thermodynamic' on page 1 undefined on
+ input line 74.
+
+
+Package natbib Warning: Citation `cai2023signatures' on page 1 undefined on inp
+ut line 74.
+
+
+Package natbib Warning: Citation `trilayergrapheneJung' on page 1 undefined on 
+input line 77.
+
+
+Package natbib Warning: Citation `abouelkomsan2020particle' on page 1 undefined
+ on input line 77.
+
+
+LaTeX Warning: Reference `fig:dispersion' on page 1 undefined on input line 78.
+
+
+
+Package natbib Warning: Citation `abouelkomsan2020particle' on page 1 undefined
+ on input line 78.
+
+
+Package natbib Warning: Citation `xie2020nature' on page 1 undefined on input l
+ine 97.
+
+
+Package natbib Warning: Citation `abouelkomsan2023quantum' on page 1 undefined 
+on input line 98.
+
+
+LaTeX Warning: Reference `fig:dispersion' on page 1 undefined on input line 100
+.
+
+
+Package natbib Warning: Citation `raul_unpub' on page 1 undefined on input line
+ 100.
+
+
+Package natbib Warning: Citation `raul_unpub' on page 1 undefined on input line
+ 100.
+
+
+LaTeX Warning: Reference `apped' on page 1 undefined on input line 100.
+
+
+Underfull \hbox (badness 1205) in paragraph at lines 87--101
+\OT1/cmr/m/n/10 and with a mi-nor con-tri-bu-tion of the Hartree term,
+[1
+Non-PDF special ignored!
+<special> header=psfrag.pro
+{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}]
+
+Package natbib Warning: Citation `raul_unpub' on page 2 undefined on input line
+ 107.
+
+
+Package natbib Warning: Citation `raul_unpub' on page 2 undefined on input line
+ 107.
+
+
+Package natbib Warning: Citation `ips-rafael' on page 2 undefined on input line
+ 112.
+
+
+Package natbib Warning: Citation `ips-2kf' on page 2 undefined on input line 11
+2.
+
+
+Package natbib Warning: Citation `ips-cavity' on page 2 undefined on input line
+ 112.
+
+
+LaTeX Warning: Reference `fig:hotspots' on page 2 undefined on input line 166.
+
+
+Package natbib Warning: Citation `max-isn' on page 2 undefined on input line 16
+6.
+
+
+Package natbib Warning: Citation `max-sdw' on page 2 undefined on input line 16
+6.
+
+
+Package natbib Warning: Citation `Lee-Dalid' on page 2 undefined on input line 
+166.
+
+
+Package natbib Warning: Citation `ips-uv-ir1' on page 2 undefined on input line
+ 166.
+
+
+Package natbib Warning: Citation `ips-uv-ir2' on page 2 undefined on input line
+ 166.
+
+
+Package natbib Warning: Citation `ips-sc' on page 2 undefined on input line 166
+.
+
+
+Package natbib Warning: Citation `ips-c2' on page 2 undefined on input line 166
+.
+
+
+Package natbib Warning: Citation `shouvik2' on page 2 undefined on input line 1
+66.
+
+
+Package natbib Warning: Citation `ips-fflo' on page 2 undefined on input line 1
+66.
+
+
+Package natbib Warning: Citation `ips-nfl-u1' on page 2 undefined on input line
+ 166.
+
+
+Package natbib Warning: Citation `ips-rafael' on page 2 undefined on input line
+ 166.
+
+
+Package natbib Warning: Citation `ips-2kf' on page 2 undefined on input line 16
+6.
+
+
+Package natbib Warning: Citation `ips-cavity' on page 2 undefined on input line
+ 166.
+
+[2 <./fig1.png> <./patches.jpg>]
+
+LaTeX Warning: Reference `fig:hotspots' on page 3 undefined on input line 226.
+
+
+LaTeX Warning: Reference `eq:CDWsymmetries' on page 3 undefined on input line 2
+33.
+
+
+Package natbib Warning: Citation `wu-potts' on page 3 undefined on input line 2
+35.
+
+
+Package natbib Warning: Citation `cenke' on page 3 undefined on input line 238.
+
+
+
+Package natbib Warning: Citation `wu-potts' on page 3 undefined on input line 2
+38.
+
+
+Package natbib Warning: Citation `nature-3state' on page 3 undefined on input l
+ine 238.
+
+
+Package natbib Warning: Citation `cenke' on page 3 undefined on input line 238.
+
+
+[3]
+
+Package natbib Warning: Citation `max-isn' on page 4 undefined on input line 24
+7.
+
+
+Package natbib Warning: Citation `Lee-Dalid' on page 4 undefined on input line 
+247.
+
+
+Package natbib Warning: Citation `ips-uv-ir1' on page 4 undefined on input line
+ 247.
+
+
+Package natbib Warning: Citation `ips-uv-ir2' on page 4 undefined on input line
+ 247.
+
+
+Package natbib Warning: Citation `metzner1' on page 4 undefined on input line 2
+48.
+
+
+Package natbib Warning: Citation `metzner' on page 4 undefined on input line 24
+8.
+
+
+Package natbib Warning: Citation `ips-2kf' on page 4 undefined on input line 24
+8.
+
+
+Package natbib Warning: Citation `Lee-Dalid' on page 4 undefined on input line 
+268.
+
+
+Package natbib Warning: Citation `ips-uv-ir1' on page 4 undefined on input line
+ 268.
+
+
+Package natbib Warning: Citation `ips-uv-ir2' on page 4 undefined on input line
+ 268.
+
+
+Package natbib Warning: Citation `ips-fflo' on page 4 undefined on input line 2
+68.
+
+
+Package natbib Warning: Citation `ips-nfl-u1' on page 4 undefined on input line
+ 268.
+
+
+Package natbib Warning: Citation `ips-rafael' on page 4 undefined on input line
+ 268.
+
+
+Package natbib Warning: Citation `max-isn' on page 4 undefined on input line 30
+9.
+
+
+Package natbib Warning: Citation `Lee-Dalid' on page 4 undefined on input line 
+309.
+
+
+Package natbib Warning: Citation `ips-uv-ir1' on page 4 undefined on input line
+ 309.
+
+
+Package natbib Warning: Citation `ips-uv-ir2' on page 4 undefined on input line
+ 309.
+
+
+Package natbib Warning: Citation `ips-fflo' on page 4 undefined on input line 3
+09.
+
+
+Package natbib Warning: Citation `ips-nfl-u1' on page 4 undefined on input line
+ 309.
+
+
+LaTeX Warning: Reference `eqs1' on page 4 undefined on input line 309.
+
+
+Package amsfonts Warning: Obsolete command \bold; \mathbf should be used instea
+d on input line 316.
+
+
+LaTeX Warning: Reference `figloops' on page 4 undefined on input line 344.
+
+
+LaTeX Warning: Reference `figloops' on page 4 undefined on input line 347.
+
+
+LaTeX Warning: Reference `secbos' on page 4 undefined on input line 365.
+
+[4]
+
+Package natbib Warning: Citation `max-isn' on page 5 undefined on input line 37
+7.
+
+
+Package natbib Warning: Citation `max-sdw' on page 5 undefined on input line 37
+7.
+
+
+Package natbib Warning: Citation `Lee-Dalid' on page 5 undefined on input line 
+377.
+
+
+Package natbib Warning: Citation `ips-uv-ir1' on page 5 undefined on input line
+ 377.
+
+
+Package natbib Warning: Citation `ips-uv-ir2' on page 5 undefined on input line
+ 377.
+
+
+Package natbib Warning: Citation `ips-fflo' on page 5 undefined on input line 3
+77.
+
+
+Package natbib Warning: Citation `ips-nfl-u1' on page 5 undefined on input line
+ 377.
+
+
+LaTeX Warning: Reference `figloops' on page 5 undefined on input line 380.
+
+
+LaTeX Warning: Reference `secferm' on page 5 undefined on input line 380.
+
+
+LaTeX Warning: Reference `secrg' on page 5 undefined on input line 406.
+
+
+LaTeX Warning: Reference `eqferm1' on page 5 undefined on input line 408.
+
+
+Overfull \hbox (8.04688pt too wide) detected at line 431
+[]
+
+LaTeX Warning: Reference `secrg' on page 5 undefined on input line 433.
+
+[5 <./bos.pdf> <./fer.pdf
+
+pdfTeX warning: pdflatex (file ./fer.pdf): PDF inclusion: multiple pdfs with pa
+ge group included in a single page
+> <./vert1.pdf
+
+pdfTeX warning: pdflatex (file ./vert1.pdf): PDF inclusion: multiple pdfs with 
+page group included in a single page
+> <./vert2.pdf
+
+pdfTeX warning: pdflatex (file ./vert2.pdf): PDF inclusion: multiple pdfs with 
+page group included in a single page
+>]
+
+LaTeX Warning: Reference `eqZvals' on page 6 undefined on input line 498.
+
+
+LaTeX Warning: Reference `eqexp' on page 6 undefined on input line 498.
+
+
+Package natbib Warning: Citation `Lee-Dalid' on page 6 undefined on input line 
+539.
+
+
+Package natbib Warning: Citation `ips-uv-ir1' on page 6 undefined on input line
+ 539.
+
+
+Package natbib Warning: Citation `ips-nfl-u1' on page 6 undefined on input line
+ 539.
+
+
+Package natbib Warning: Citation `ips-2kf' on page 6 undefined on input line 55
+3.
+
+
+Package natbib Warning: Citation `ips-cavity' on page 6 undefined on input line
+ 553.
+
+
+Package natbib Warning: Citation `wu-potts' on page 6 undefined on input line 5
+55.
+
+
+Package natbib Warning: Citation `ips-subir' on page 6 undefined on input line 
+555.
+
+
+Package natbib Warning: Citation `ips-hermann' on page 6 undefined on input lin
+e 555.
+
+
+Package natbib Warning: Citation `ips-hermann2' on page 6 undefined on input li
+ne 555.
+
+
+Package natbib Warning: Citation `ips-hermann3' on page 6 undefined on input li
+ne 555.
+
+
+Package natbib Warning: Citation `ips-hermann-review' on page 6 undefined on in
+put line 555.
+
+
+Package natbib Warning: Citation `ips-zero-mode' on page 6 undefined on input l
+ine 555.
+
+
+Package natbib Warning: Citation `else' on page 6 undefined on input line 555.
+
+
+Package natbib Warning: Citation `ips-kazi' on page 6 undefined on input line 5
+55.
+
+
+Package natbib Warning: Citation `ips-kazi2' on page 6 undefined on input line 
+555.
+
+[6]
+
+Package natbib Warning: Citation `raul_unpub' on page 7 undefined on input line
+ 578.
+
+
+Package natbib Warning: Citation `raul_unpub' on page 7 undefined on input line
+ 578.
+
+
+Package natbib Warning: Citation `raul_unpub' on page 7 undefined on input line
+ 584.
+
+
+Package natbib Warning: Citation `abouelkomsan2020particle' on page 7 undefined
+ on input line 584.
+
+
+Package natbib Warning: Citation `repellin2020chern' on page 7 undefined on inp
+ut line 584.
+
+
+Package natbib Warning: Citation `xie2021fractional' on page 7 undefined on inp
+ut line 584.
+
+
+Package natbib Warning: Citation `goldman2023zero' on page 7 undefined on input
+ line 584.
+
+
+Package natbib Warning: Citation `dong2023composite' on page 7 undefined on inp
+ut line 584.
+
+
+Package natbib Warning: Citation `reddy2023fractional' on page 7 undefined on i
+nput line 584.
+
+
+LaTeX Warning: Reference `fig:ED' on page 7 undefined on input line 598.
+
+
+LaTeX Warning: Reference `fig:ED' on page 7 undefined on input line 619.
+
+
+Package natbib Warning: Citation `regan2020mott' on page 7 undefined on input l
+ine 620.
+
+
+Package natbib Warning: Citation `xu2020correlated' on page 7 undefined on inpu
+t line 620.
+
+
+LaTeX Warning: Reference `figloops' on page 7 undefined on input line 630.
+
+[7 <./fig2.png>]
+
+LaTeX Warning: Reference `figloops' on page 8 undefined on input line 682.
+
+[8]
+
+LaTeX Warning: Reference `figloops' on page 9 undefined on input line 855.
+
+
+LaTeX Warning: Reference `figloops' on page 9 undefined on input line 899.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 949.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\Gamma' on input line 949.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 949.
+
+[9]
+
+Package natbib Warning: Citation `metzner1' on page 10 undefined on input line 
+1061.
+
+
+Package natbib Warning: Citation `metzner2' on page 10 undefined on input line 
+1061.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 1068.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\gamma' on input line 1068.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `subscript' on input line 1068.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 1068.
+
+[10]
+
+LaTeX Warning: Reference `eqs1' on page 11 undefined on input line 1189.
+
+
+Package natbib Warning: Citation `thooft' on page 11 undefined on input line 11
+89.
+
+
+Package natbib Warning: Citation `weinberg' on page 11 undefined on input line 
+1189.
+
+[11]
+
+Package natbib Warning: Citation `srednicki' on page 12 undefined on input line
+ 1279.
+
+(./arxiv_moire.bbl
+
+LaTeX Warning: Reference `LastBibItem' on page 12 undefined on input line 9.
+
+
+Underfull \hbox (badness 1769) in paragraph at lines 139--151
+ \OT1/cmr/m/n/9 J. Y. Luo, J. D. Sanchez-Yamagishi, K. Watan-abe,
+[12])
+
+Package natbib Warning: There were undefined citations.
+
+[13] (/tmp/tmpblsa475z/arxiv_moire.aux
+
+Package natbib Warning: Citation(s) may have changed.
+(natbib)                Rerun to get citations correct.
+
+)
+
+LaTeX Warning: There were undefined references.
+
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+ )
+(see the transcript file for additional information)</usr/share/texmf/fonts/typ
+e1/public/amsfonts/cm/cmbx10.pfb></usr/share/texmf/fonts/type1/public/amsfonts/
+cm/cmbx12.pfb></usr/share/texmf/fonts/type1/public/amsfonts/cm/cmbx7.pfb></usr/
+share/texmf/fonts/type1/public/amsfonts/cm/cmbx9.pfb></usr/share/texmf/fonts/ty
+pe1/public/amsfonts/cm/cmex10.pfb></usr/share/texmf/fonts/type1/public/amsfonts
+/cm/cmmi10.pfb></usr/share/texmf/fonts/type1/public/amsfonts/cm/cmmi5.pfb></usr
+/share/texmf/fonts/type1/public/amsfonts/cm/cmmi6.pfb></usr/share/texmf/fonts/t
+ype1/public/amsfonts/cm/cmmi7.pfb></usr/share/texmf/fonts/type1/public/amsfonts
+/cm/cmmi9.pfb></usr/share/texmf/fonts/type1/public/amsfonts/cm/cmmib10.pfb></us
+r/share/texmf/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/share/texmf/fonts/
+type1/public/amsfonts/cm/cmr5.pfb></usr/share/texmf/fonts/type1/public/amsfonts
+/cm/cmr6.pfb></usr/share/texmf/fonts/type1/public/amsfonts/cm/cmr7.pfb></usr/sh
+are/texmf/fonts/type1/public/amsfonts/cm/cmr8.pfb></usr/share/texmf/fonts/type1
+/public/amsfonts/cm/cmr9.pfb></usr/share/texmf/fonts/type1/public/amsfonts/cm/c
+msy10.pfb></usr/share/texmf/fonts/type1/public/amsfonts/cm/cmsy5.pfb></usr/shar
+e/texmf/fonts/type1/public/amsfonts/cm/cmsy6.pfb></usr/share/texmf/fonts/type1/
+public/amsfonts/cm/cmsy7.pfb></usr/share/texmf/fonts/type1/public/amsfonts/cm/c
+msy9.pfb></usr/share/texmf/fonts/type1/public/amsfonts/cm/cmti10.pfb></usr/shar
+e/texmf/fonts/type1/public/amsfonts/cm/cmti9.pfb>
+Output written on /tmp/tmpblsa475z/arxiv_moire.pdf (13 pages, 1051114 bytes).
+SyncTeX written on /tmp/tmpblsa475z/arxiv_moire.synctex.gz.
+Transcript written on /tmp/tmpblsa475z/arxiv_moire.log.
+Latexmk: Getting log file '/tmp/tmpblsa475z/arxiv_moire.log'
+Latexmk: Examining '/tmp/tmpblsa475z/arxiv_moire.fls'
+Latexmk: Examining '/tmp/tmpblsa475z/arxiv_moire.log'
+Latexmk: Found input bbl file 'arxiv_moire.bbl'
+Latexmk: References changed.
+Latexmk: References changed.
+Latexmk: Log file says output to '/tmp/tmpblsa475z/arxiv_moire.pdf'
+Latexmk: Found bibliography file(s):
+  ./biblio.bib
+  /tmp/tmpblsa475z/arxiv_moireNotes.bib
+Latexmk: applying rule 'bibtex arxiv_moire'...
+Rule 'bibtex arxiv_moire':  Reasons for rerun
+Category 'other':
+  Rerun of 'bibtex arxiv_moire' forced or previously required:
+    Reason or flag: 'Initial set up of rule'
+
+------------
+Run number 1 of rule 'bibtex arxiv_moire'
+------------
+------------
+Running 'bibtex  "arxiv_moire.aux"'
+------------
+This is BibTeX, Version 0.99d (TeX Live 2025/TeX Live for SUSE Linux)
+The top-level auxiliary file: arxiv_moire.aux
+The style file: apsrev4-2.bst
+Database file #1: arxiv_moireNotes.bib
+Database file #2: biblio.bib
+control{REVTEX42Control}, control.key{N/A}, control.author{N/A}, control.editor{N/A}, control.title{N/A}, control.pages{N/A}, control.year{N/A}, control.eprint{N/A}, 
+control{apsrev42Control}, control.key{N/A}, control.author{08}, control.editor{1}, control.title{0}, control.pages{0}, control.year{1}, control.eprint{N/A}, 
+Warning--jnrlst (dependency: not reversed) set 1
+apsrev4-2.bst 2019-01-14 (MD) hand-edited version of apsrev4-1.bst
+Control: key (0) 
+Control: author (8) initials jnrlst
+Control: editor formatted (1) identically to author
+Control: production of article title (0) allowed
+Control: page (0) single
+Control: year (1) truncated
+Control: production of eprint (0) enabled
+Warning--empty year in raul_unpub
+(There were 2 warnings)
+Latexmk: applying rule 'pdflatex'...
+Rule 'pdflatex':  Reasons for rerun
+Changed files or newly in use/created:
+  /tmp/tmpblsa475z/arxiv_moire.aux
+  /tmp/tmpblsa475z/arxiv_moire.out
+
+------------
+Run number 2 of rule 'pdflatex'
+------------
+------------
+Running 'pdflatex  -interaction=nonstopmode -recorder -output-directory="/tmp/tmpblsa475z"  "arxiv_moire.tex"'
+------------
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025/TeX Live for SUSE Linux) (preloaded format=pdflatex)
+ restricted \write18 enabled.
+entering extended mode
+(./arxiv_moire.tex
+LaTeX2e <2024-11-01> patch level 2
+L3 programming layer <2025-01-18>
+(/usr/share/texmf/tex/latex/revtex/revtex4-2.cls
+Document Class: revtex4-2 2022/06/05 4.2f (https://journals.aps.org/revtex/ for
+ documentation)
+ltxutil[2022/06/05 4.2f utilities package (portions licensed from W. E. Baxter 
+web at superscript.com)]
+ltxfront[2022/06/05 4.2f frontmatter package (AO,DPC,MD)]
+ltxgrid[2022/06/05 4.2f page grid package (portions licensed from W. E. Baxter 
+web at superscript.com)]
+(/usr/share/texmf/tex/latex/revtex/aps4-2.rtx)
+(/usr/share/texmf/tex/latex/revtex/aps10pt4-2.rtx)
+(/usr/share/texmf/tex/latex/textcase/textcase.sty)
+(/usr/share/texmf/tex/latex/url/url.sty)
+(/usr/share/texmf/tex/latex/natbib/natbib.sty)
+(/usr/share/texmf/tex/latex/revtex/revsymb4-2.sty))
+(/usr/share/texmf/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(/usr/share/texmf/tex/latex/amsmath/amstext.sty
+(/usr/share/texmf/tex/latex/amsmath/amsgen.sty))
+(/usr/share/texmf/tex/latex/amsmath/amsbsy.sty)
+(/usr/share/texmf/tex/latex/amsmath/amsopn.sty))
+(/usr/share/texmf/tex/latex/amsfonts/amssymb.sty
+(/usr/share/texmf/tex/latex/amsfonts/amsfonts.sty))
+(/usr/share/texmf/tex/latex/comment/comment.sty Excluding comment 'comment')
+(/usr/share/texmf/tex/generic/babel/babel.sty
+(/usr/share/texmf/tex/generic/babel/txtbabel.def)
+(/usr/share/texmf/tex/generic/babel-english/english.ldf))
+(/usr/share/texmf/tex/generic/babel/locale/en/babel-english.tex)
+(/usr/share/texmf/tex/latex/graphics/graphicx.sty
+(/usr/share/texmf/tex/latex/graphics/keyval.sty)
+(/usr/share/texmf/tex/latex/graphics/graphics.sty
+(/usr/share/texmf/tex/latex/graphics/trig.sty)
+(/usr/share/texmf/tex/latex/graphics-cfg/graphics.cfg)
+(/usr/share/texmf/tex/latex/graphics-def/pdftex.def)))
+(/usr/share/texmf/tex/latex/graphics/color.sty
+(/usr/share/texmf/tex/latex/graphics-cfg/color.cfg)
+(/usr/share/texmf/tex/latex/graphics/mathcolor.ltx))
+(/usr/share/texmf/tex/latex/xcolor/xcolor.sty
+(/usr/share/texmf/tex/latex/graphics-cfg/color.cfg)
+(/usr/share/texmf/tex/latex/graphics/mathcolor.ltx))
+(/usr/share/texmf/tex/latex/chngcntr/chngcntr.sty)
+(/usr/share/texmf/tex/latex/units/nicefrac.sty
+(/usr/share/texmf/tex/latex/base/ifthen.sty))
+(/usr/share/texmf/tex/latex/multirow/multirow.sty)
+(/usr/share/texmf/tex/latex/subfigure/subfigure.sty
+****************************************
+* Local config file subfigure.cfg used *
+****************************************
+(/usr/share/texmf/tex/latex/subfigure/subfigure.cfg))
+(/usr/share/texmf/tex/latex/bbold/bbold.sty)
+(/usr/share/texmf/tex/latex/float/float.sty)
+(/usr/share/texmf/tex/latex/carlisle/slashed.sty)
+(/usr/share/texmf/tex/latex/tools/dcolumn.sty
+(/usr/share/texmf/tex/latex/tools/array.sty))
+(/usr/share/texmf/tex/latex/base/latexsym.sty)
+(/usr/share/texmf/tex/latex/colortbl/colortbl.sty)
+(/usr/share/texmf/tex/latex/psfrag/psfrag.sty)
+(/usr/share/texmf/tex/latex/bbm-macros/bbm.sty)
+(/usr/share/texmf/tex/latex/tools/bm.sty)
+(/usr/share/texmf/tex/latex/physics/physics.sty
+(/usr/share/texmf/tex/latex/l3packages/xparse/xparse.sty
+(/usr/share/texmf/tex/latex/l3kernel/expl3.sty
+(/usr/share/texmf/tex/latex/l3backend/l3backend-pdftex.def))))
+(/usr/share/texmf/tex/latex/titlesec/titlesec.sty)
+(/usr/share/texmf/tex/latex/doublestroke/dsfont.sty)
+(/usr/share/texmf/tex/latex/geometry/geometry.sty
+(/usr/share/texmf/tex/generic/iftex/ifvtex.sty
+(/usr/share/texmf/tex/generic/iftex/iftex.sty)))
+(/usr/share/texmf/tex/latex/hyperref/hyperref.sty
+(/usr/share/texmf/tex/latex/kvsetkeys/kvsetkeys.sty)
+(/usr/share/texmf/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+(/usr/share/texmf/tex/generic/pdfescape/pdfescape.sty
+(/usr/share/texmf/tex/generic/ltxcmds/ltxcmds.sty)
+(/usr/share/texmf/tex/generic/pdftexcmds/pdftexcmds.sty
+(/usr/share/texmf/tex/generic/infwarerr/infwarerr.sty)))
+(/usr/share/texmf/tex/latex/hycolor/hycolor.sty)
+(/usr/share/texmf/tex/latex/hyperref/nameref.sty
+(/usr/share/texmf/tex/latex/refcount/refcount.sty)
+(/usr/share/texmf/tex/generic/gettitlestring/gettitlestring.sty
+(/usr/share/texmf/tex/latex/kvoptions/kvoptions.sty))
+
+Package nameref Warning: The definition of \label has changed! 
+(nameref)                Check your packages! 
+(nameref)                Replacing it with the kernel definition on input line 
+149.
+
+) (/usr/share/texmf/tex/latex/etoolbox/etoolbox.sty)
+(/usr/share/texmf/tex/generic/stringenc/stringenc.sty)
+(/usr/share/texmf/tex/latex/hyperref/pd1enc.def)
+(/usr/share/texmf/tex/generic/intcalc/intcalc.sty)
+(/usr/share/texmf/tex/latex/hyperref/puenc.def)
+(/usr/share/texmf/tex/generic/bitset/bitset.sty
+(/usr/share/texmf/tex/generic/bigintcalc/bigintcalc.sty))
+(/usr/share/texmf/tex/latex/base/atbegshi-ltx.sty))
+(/usr/share/texmf/tex/latex/hyperref/hpdftex.def
+(/usr/share/texmf/tex/latex/base/atveryend-ltx.sty)
+(/usr/share/texmf/tex/latex/rerunfilecheck/rerunfilecheck.sty
+(/usr/share/texmf/tex/generic/uniquecounter/uniquecounter.sty)))
+
+Class revtex4-2 Warning: Repair the float package.
+
+(/tmp/tmpblsa475z/arxiv_moire.aux)
+(/usr/share/texmf/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (/usr/share/texmf/tex/latex/epstopdf-pkg/epstopdf-base.sty
+(/usr/share/texmf/tex/latex/latexconfig/epstopdf-sys.cfg))
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+(/tmp/tmpblsa475z/arxiv_moire.out) (/tmp/tmpblsa475z/arxiv_moire.out)
+(/usr/share/texmf/tex/latex/amsfonts/umsa.fd)
+(/usr/share/texmf/tex/latex/amsfonts/umsb.fd)
+(/usr/share/texmf/tex/latex/base/ulasy.fd) (/tmp/tmpblsa475z/arxiv_moire.toc)
+! Undefined control sequence.
+l.72 \dfkgljdflkgj
+                  
+
+Underfull \hbox (badness 1205) in paragraph at lines 87--101
+\OT1/cmr/m/n/10 and with a mi-nor con-tri-bu-tion of the Hartree term,
+[1
+Non-PDF special ignored!
+<special> header=psfrag.pro
+{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}] [2 <./fig1.png> <./patches
+.jpg>] [3]
+
+Package amsfonts Warning: Obsolete command \bold; \mathbf should be used instea
+d on input line 316.
+
+[4]
+Overfull \hbox (8.04688pt too wide) detected at line 431
+[]
+[5 <./bos.pdf> <./fer.pdf
+
+pdfTeX warning: pdflatex (file ./fer.pdf): PDF inclusion: multiple pdfs with pa
+ge group included in a single page
+> <./vert1.pdf
+
+pdfTeX warning: pdflatex (file ./vert1.pdf): PDF inclusion: multiple pdfs with 
+page group included in a single page
+> <./vert2.pdf
+
+pdfTeX warning: pdflatex (file ./vert2.pdf): PDF inclusion: multiple pdfs with 
+page group included in a single page
+>] [6] [7 <./fig2.png>] [8]
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 949.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\Gamma' on input line 949.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 949.
+
+[9]
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 1068.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\gamma' on input line 1068.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `subscript' on input line 1068.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 1068.
+
+[10] [11] (./arxiv_moire.bbl
+Underfull \hbox (badness 1092) in paragraph at lines 98--107
+ []\OT1/cmr/m/n/9 R. Bistritzer and A. H. Mac-Don-ald, Moir^^Se bands in
+[12]) [13] (/tmp/tmpblsa475z/arxiv_moire.aux) )
+(see the transcript file for additional information)</usr/share/texmf/fonts/typ
+e1/public/amsfonts/cm/cmbx10.pfb></usr/share/texmf/fonts/type1/public/amsfonts/
+cm/cmbx12.pfb></usr/share/texmf/fonts/type1/public/amsfonts/cm/cmbx7.pfb></usr/
+share/texmf/fonts/type1/public/amsfonts/cm/cmbx9.pfb></usr/share/texmf/fonts/ty
+pe1/public/amsfonts/cm/cmex10.pfb></usr/share/texmf/fonts/type1/public/amsfonts
+/cm/cmmi10.pfb></usr/share/texmf/fonts/type1/public/amsfonts/cm/cmmi5.pfb></usr
+/share/texmf/fonts/type1/public/amsfonts/cm/cmmi6.pfb></usr/share/texmf/fonts/t
+ype1/public/amsfonts/cm/cmmi7.pfb></usr/share/texmf/fonts/type1/public/amsfonts
+/cm/cmmi9.pfb></usr/share/texmf/fonts/type1/public/amsfonts/cm/cmmib10.pfb></us
+r/share/texmf/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/share/texmf/fonts/
+type1/public/amsfonts/cm/cmr5.pfb></usr/share/texmf/fonts/type1/public/amsfonts
+/cm/cmr6.pfb></usr/share/texmf/fonts/type1/public/amsfonts/cm/cmr7.pfb></usr/sh
+are/texmf/fonts/type1/public/amsfonts/cm/cmr8.pfb></usr/share/texmf/fonts/type1
+/public/amsfonts/cm/cmr9.pfb></usr/share/texmf/fonts/type1/public/amsfonts/cm/c
+msy10.pfb></usr/share/texmf/fonts/type1/public/amsfonts/cm/cmsy5.pfb></usr/shar
+e/texmf/fonts/type1/public/amsfonts/cm/cmsy6.pfb></usr/share/texmf/fonts/type1/
+public/amsfonts/cm/cmsy7.pfb></usr/share/texmf/fonts/type1/public/amsfonts/cm/c
+msy9.pfb></usr/share/texmf/fonts/type1/public/amsfonts/cm/cmti10.pfb></usr/shar
+e/texmf/fonts/type1/public/amsfonts/cm/cmti9.pfb>
+Output written on /tmp/tmpblsa475z/arxiv_moire.pdf (13 pages, 1054704 bytes).
+SyncTeX written on /tmp/tmpblsa475z/arxiv_moire.synctex.gz.
+Transcript written on /tmp/tmpblsa475z/arxiv_moire.log.
+Latexmk: Getting log file '/tmp/tmpblsa475z/arxiv_moire.log'
+Latexmk: Examining '/tmp/tmpblsa475z/arxiv_moire.fls'
+Latexmk: Examining '/tmp/tmpblsa475z/arxiv_moire.log'
+Latexmk: Found input bbl file 'arxiv_moire.bbl'
+Latexmk: Log file says output to '/tmp/tmpblsa475z/arxiv_moire.pdf'
+Latexmk: Found bibliography file(s):
+  ./biblio.bib
+  /tmp/tmpblsa475z/arxiv_moireNotes.bib
+Latexmk: applying rule 'pdflatex'...
+Rule 'pdflatex':  Reasons for rerun
+Changed files or newly in use/created:
+  /tmp/tmpblsa475z/arxiv_moire.toc
+
+------------
+Run number 3 of rule 'pdflatex'
+------------
+------------
+Running 'pdflatex  -interaction=nonstopmode -recorder -output-directory="/tmp/tmpblsa475z"  "arxiv_moire.tex"'
+------------
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025/TeX Live for SUSE Linux) (preloaded format=pdflatex)
+ restricted \write18 enabled.
+entering extended mode
+(./arxiv_moire.tex
+LaTeX2e <2024-11-01> patch level 2
+L3 programming layer <2025-01-18>
+(/usr/share/texmf/tex/latex/revtex/revtex4-2.cls
+Document Class: revtex4-2 2022/06/05 4.2f (https://journals.aps.org/revtex/ for
+ documentation)
+ltxutil[2022/06/05 4.2f utilities package (portions licensed from W. E. Baxter 
+web at superscript.com)]
+ltxfront[2022/06/05 4.2f frontmatter package (AO,DPC,MD)]
+ltxgrid[2022/06/05 4.2f page grid package (portions licensed from W. E. Baxter 
+web at superscript.com)]
+(/usr/share/texmf/tex/latex/revtex/aps4-2.rtx)
+(/usr/share/texmf/tex/latex/revtex/aps10pt4-2.rtx)
+(/usr/share/texmf/tex/latex/textcase/textcase.sty)
+(/usr/share/texmf/tex/latex/url/url.sty)
+(/usr/share/texmf/tex/latex/natbib/natbib.sty)
+(/usr/share/texmf/tex/latex/revtex/revsymb4-2.sty))
+(/usr/share/texmf/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(/usr/share/texmf/tex/latex/amsmath/amstext.sty
+(/usr/share/texmf/tex/latex/amsmath/amsgen.sty))
+(/usr/share/texmf/tex/latex/amsmath/amsbsy.sty)
+(/usr/share/texmf/tex/latex/amsmath/amsopn.sty))
+(/usr/share/texmf/tex/latex/amsfonts/amssymb.sty
+(/usr/share/texmf/tex/latex/amsfonts/amsfonts.sty))
+(/usr/share/texmf/tex/latex/comment/comment.sty Excluding comment 'comment')
+(/usr/share/texmf/tex/generic/babel/babel.sty
+(/usr/share/texmf/tex/generic/babel/txtbabel.def)
+(/usr/share/texmf/tex/generic/babel-english/english.ldf))
+(/usr/share/texmf/tex/generic/babel/locale/en/babel-english.tex)
+(/usr/share/texmf/tex/latex/graphics/graphicx.sty
+(/usr/share/texmf/tex/latex/graphics/keyval.sty)
+(/usr/share/texmf/tex/latex/graphics/graphics.sty
+(/usr/share/texmf/tex/latex/graphics/trig.sty)
+(/usr/share/texmf/tex/latex/graphics-cfg/graphics.cfg)
+(/usr/share/texmf/tex/latex/graphics-def/pdftex.def)))
+(/usr/share/texmf/tex/latex/graphics/color.sty
+(/usr/share/texmf/tex/latex/graphics-cfg/color.cfg)
+(/usr/share/texmf/tex/latex/graphics/mathcolor.ltx))
+(/usr/share/texmf/tex/latex/xcolor/xcolor.sty
+(/usr/share/texmf/tex/latex/graphics-cfg/color.cfg)
+(/usr/share/texmf/tex/latex/graphics/mathcolor.ltx))
+(/usr/share/texmf/tex/latex/chngcntr/chngcntr.sty)
+(/usr/share/texmf/tex/latex/units/nicefrac.sty
+(/usr/share/texmf/tex/latex/base/ifthen.sty))
+(/usr/share/texmf/tex/latex/multirow/multirow.sty)
+(/usr/share/texmf/tex/latex/subfigure/subfigure.sty
+****************************************
+* Local config file subfigure.cfg used *
+****************************************
+(/usr/share/texmf/tex/latex/subfigure/subfigure.cfg))
+(/usr/share/texmf/tex/latex/bbold/bbold.sty)
+(/usr/share/texmf/tex/latex/float/float.sty)
+(/usr/share/texmf/tex/latex/carlisle/slashed.sty)
+(/usr/share/texmf/tex/latex/tools/dcolumn.sty
+(/usr/share/texmf/tex/latex/tools/array.sty))
+(/usr/share/texmf/tex/latex/base/latexsym.sty)
+(/usr/share/texmf/tex/latex/colortbl/colortbl.sty)
+(/usr/share/texmf/tex/latex/psfrag/psfrag.sty)
+(/usr/share/texmf/tex/latex/bbm-macros/bbm.sty)
+(/usr/share/texmf/tex/latex/tools/bm.sty)
+(/usr/share/texmf/tex/latex/physics/physics.sty
+(/usr/share/texmf/tex/latex/l3packages/xparse/xparse.sty
+(/usr/share/texmf/tex/latex/l3kernel/expl3.sty
+(/usr/share/texmf/tex/latex/l3backend/l3backend-pdftex.def))))
+(/usr/share/texmf/tex/latex/titlesec/titlesec.sty)
+(/usr/share/texmf/tex/latex/doublestroke/dsfont.sty)
+(/usr/share/texmf/tex/latex/geometry/geometry.sty
+(/usr/share/texmf/tex/generic/iftex/ifvtex.sty
+(/usr/share/texmf/tex/generic/iftex/iftex.sty)))
+(/usr/share/texmf/tex/latex/hyperref/hyperref.sty
+(/usr/share/texmf/tex/latex/kvsetkeys/kvsetkeys.sty)
+(/usr/share/texmf/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+(/usr/share/texmf/tex/generic/pdfescape/pdfescape.sty
+(/usr/share/texmf/tex/generic/ltxcmds/ltxcmds.sty)
+(/usr/share/texmf/tex/generic/pdftexcmds/pdftexcmds.sty
+(/usr/share/texmf/tex/generic/infwarerr/infwarerr.sty)))
+(/usr/share/texmf/tex/latex/hycolor/hycolor.sty)
+(/usr/share/texmf/tex/latex/hyperref/nameref.sty
+(/usr/share/texmf/tex/latex/refcount/refcount.sty)
+(/usr/share/texmf/tex/generic/gettitlestring/gettitlestring.sty
+(/usr/share/texmf/tex/latex/kvoptions/kvoptions.sty))
+
+Package nameref Warning: The definition of \label has changed! 
+(nameref)                Check your packages! 
+(nameref)                Replacing it with the kernel definition on input line 
+149.
+
+) (/usr/share/texmf/tex/latex/etoolbox/etoolbox.sty)
+(/usr/share/texmf/tex/generic/stringenc/stringenc.sty)
+(/usr/share/texmf/tex/latex/hyperref/pd1enc.def)
+(/usr/share/texmf/tex/generic/intcalc/intcalc.sty)
+(/usr/share/texmf/tex/latex/hyperref/puenc.def)
+(/usr/share/texmf/tex/generic/bitset/bitset.sty
+(/usr/share/texmf/tex/generic/bigintcalc/bigintcalc.sty))
+(/usr/share/texmf/tex/latex/base/atbegshi-ltx.sty))
+(/usr/share/texmf/tex/latex/hyperref/hpdftex.def
+(/usr/share/texmf/tex/latex/base/atveryend-ltx.sty)
+(/usr/share/texmf/tex/latex/rerunfilecheck/rerunfilecheck.sty
+(/usr/share/texmf/tex/generic/uniquecounter/uniquecounter.sty)))
+
+Class revtex4-2 Warning: Repair the float package.
+
+(/tmp/tmpblsa475z/arxiv_moire.aux)
+(/usr/share/texmf/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (/usr/share/texmf/tex/latex/epstopdf-pkg/epstopdf-base.sty
+(/usr/share/texmf/tex/latex/latexconfig/epstopdf-sys.cfg))
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+(/tmp/tmpblsa475z/arxiv_moire.out) (/tmp/tmpblsa475z/arxiv_moire.out)
+(/usr/share/texmf/tex/latex/amsfonts/umsa.fd)
+(/usr/share/texmf/tex/latex/amsfonts/umsb.fd)
+(/usr/share/texmf/tex/latex/base/ulasy.fd) (/tmp/tmpblsa475z/arxiv_moire.toc)
+! Undefined control sequence.
+l.72 \dfkgljdflkgj
+                  
+
+Underfull \hbox (badness 1205) in paragraph at lines 87--101
+\OT1/cmr/m/n/10 and with a mi-nor con-tri-bu-tion of the Hartree term,
+[1
+Non-PDF special ignored!
+<special> header=psfrag.pro
+{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}] [2 <./fig1.png> <./patches
+.jpg>] [3]
+
+Package amsfonts Warning: Obsolete command \bold; \mathbf should be used instea
+d on input line 316.
+
+[4]
+Overfull \hbox (8.04688pt too wide) detected at line 431
+[]
+[5 <./bos.pdf> <./fer.pdf
+
+pdfTeX warning: pdflatex (file ./fer.pdf): PDF inclusion: multiple pdfs with pa
+ge group included in a single page
+> <./vert1.pdf
+
+pdfTeX warning: pdflatex (file ./vert1.pdf): PDF inclusion: multiple pdfs with 
+page group included in a single page
+> <./vert2.pdf
+
+pdfTeX warning: pdflatex (file ./vert2.pdf): PDF inclusion: multiple pdfs with 
+page group included in a single page
+>] [6] [7 <./fig2.png>] [8]
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 949.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\Gamma' on input line 949.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 949.
+
+[9]
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 1068.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\gamma' on input line 1068.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `subscript' on input line 1068.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 1068.
+
+[10] [11] (./arxiv_moire.bbl
+Underfull \hbox (badness 1092) in paragraph at lines 98--107
+ []\OT1/cmr/m/n/9 R. Bistritzer and A. H. Mac-Don-ald, Moir^^Se bands in
+[12]) [13] (/tmp/tmpblsa475z/arxiv_moire.aux) )
+(see the transcript file for additional information)</usr/share/texmf/fonts/typ
+e1/public/amsfonts/cm/cmbx10.pfb></usr/share/texmf/fonts/type1/public/amsfonts/
+cm/cmbx12.pfb></usr/share/texmf/fonts/type1/public/amsfonts/cm/cmbx7.pfb></usr/
+share/texmf/fonts/type1/public/amsfonts/cm/cmbx9.pfb></usr/share/texmf/fonts/ty
+pe1/public/amsfonts/cm/cmex10.pfb></usr/share/texmf/fonts/type1/public/amsfonts
+/cm/cmmi10.pfb></usr/share/texmf/fonts/type1/public/amsfonts/cm/cmmi5.pfb></usr
+/share/texmf/fonts/type1/public/amsfonts/cm/cmmi6.pfb></usr/share/texmf/fonts/t
+ype1/public/amsfonts/cm/cmmi7.pfb></usr/share/texmf/fonts/type1/public/amsfonts
+/cm/cmmi9.pfb></usr/share/texmf/fonts/type1/public/amsfonts/cm/cmmib10.pfb></us
+r/share/texmf/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/share/texmf/fonts/
+type1/public/amsfonts/cm/cmr5.pfb></usr/share/texmf/fonts/type1/public/amsfonts
+/cm/cmr6.pfb></usr/share/texmf/fonts/type1/public/amsfonts/cm/cmr7.pfb></usr/sh
+are/texmf/fonts/type1/public/amsfonts/cm/cmr8.pfb></usr/share/texmf/fonts/type1
+/public/amsfonts/cm/cmr9.pfb></usr/share/texmf/fonts/type1/public/amsfonts/cm/c
+msy10.pfb></usr/share/texmf/fonts/type1/public/amsfonts/cm/cmsy5.pfb></usr/shar
+e/texmf/fonts/type1/public/amsfonts/cm/cmsy6.pfb></usr/share/texmf/fonts/type1/
+public/amsfonts/cm/cmsy7.pfb></usr/share/texmf/fonts/type1/public/amsfonts/cm/c
+msy9.pfb></usr/share/texmf/fonts/type1/public/amsfonts/cm/cmti10.pfb></usr/shar
+e/texmf/fonts/type1/public/amsfonts/cm/cmti9.pfb>
+Output written on /tmp/tmpblsa475z/arxiv_moire.pdf (13 pages, 1054704 bytes).
+SyncTeX written on /tmp/tmpblsa475z/arxiv_moire.synctex.gz.
+Transcript written on /tmp/tmpblsa475z/arxiv_moire.log.
+Latexmk: Getting log file '/tmp/tmpblsa475z/arxiv_moire.log'
+Latexmk: Examining '/tmp/tmpblsa475z/arxiv_moire.fls'
+Latexmk: Examining '/tmp/tmpblsa475z/arxiv_moire.log'
+Latexmk: Found input bbl file 'arxiv_moire.bbl'
+Latexmk: Log file says output to '/tmp/tmpblsa475z/arxiv_moire.pdf'
+Latexmk: Found bibliography file(s):
+  ./biblio.bib
+  /tmp/tmpblsa475z/arxiv_moireNotes.bib
+Latexmk: Errors, in force_mode: so I tried finishing targets
+Collected error summary (may duplicate other messages):
+  pdflatex: Command for 'pdflatex' gave return code 1
+      Refer to '/tmp/tmpblsa475z/arxiv_moire.log' and/or above output for details
+Latexmk: Undoing directory change
+

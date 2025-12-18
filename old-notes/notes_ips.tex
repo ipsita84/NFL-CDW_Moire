@@ -1,0 +1,207 @@
+\documentclass[prx,onecolumn,nofootinbib,citeautoscript,eqsecnum,10pt,longbibliography,notitlepage]{revtex4-2}
+
+\usepackage{graphicx}% Include Fig.~files
+\usepackage{dcolumn}% Align table columns on decimal point
+\usepackage{bm}% bold math
+\usepackage{color} 
+\usepackage{amsmath}
+\usepackage{tabularx,graphicx}
+\usepackage{epstopdf}
+\usepackage{latexsym}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage{color, colortbl}
+\usepackage{psfrag}
+\usepackage{bbm}
+\usepackage{bm}
+\usepackage{titlesec}
+\usepackage{dsfont}
+\usepackage{feynmp}
+\usepackage{slashed}
+\usepackage{multirow}
+\usepackage[tight]{subfigure} 
+
+
+\usepackage[papersize={8.5in,11in}]{geometry}
+
+\usepackage{color}
+\definecolor{darkblue}{rgb}{0.,0.,0.4}
+\definecolor{darkred}{rgb}{0.5,0.,0.}
+\definecolor{BlueViolet}{RGB}{138,43,226}
+\definecolor{SkyBlue}{RGB}{30,144,255}
+\definecolor{DarkGreen}{RGB}{0,100,0}
+\usepackage[pdftex,colorlinks=true,linkcolor=darkblue,citecolor=blue,urlcolor=darkred]{hyperref}
+
+\usepackage{physics}
+
+\geometry{top=2 cm, left=1.5 cm, right=1.5 cm, bottom=2 cm}        
+
+
+\newcommand{\bk}{\mathbf{k}}
+\newcommand{\bp}{\mathbf{p}}
+\newcommand{\bq}{\mathbf{q}}
+\newcommand{\br}{\mathbf{r}}
+\newcommand{\bA}{\mathbf{A}}
+\newcommand{\be}{\mathbf{e}}
+
+\renewcommand{\epsilon}{\varepsilon}
+
+\def \nn{\nonumber \\}
+
+
+
+\newcommand{\intd}[2]{\int\negthinspace\negthickspace\frac{d^{#2}% 
+#1}{(2\pi)^{#2}}}
+\newcommand{\intdef}[3]{\int_{#2}^{#3}\negthickspace\frac{d #1}{%
+2\pi}}
+
+\newcommand{\ve}{{\varepsilon}}
+%%%%%%%%%%%%%%%%%%%% 
+
+
+
+
+\begin{document}
+
+
+
+\title{CDW instabilitites}
+
+
+
+\author{Ipsita Mandal}
+\affiliation{Institute of Nuclear Physics, Polish Academy of Sciences, 31-342 Krak\'{o}w, Poland}
+
+
+
+\begin{abstract}
+xxx
+\end{abstract}
+
+
+\maketitle
+
+\tableofcontents
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Introduction}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Action around the hot spots at $\nu = 1/4$ and $\nu = 1/3$}
+
+
+	
+	For $\nu = 1/4$, I noticed that the Fermi surface contours are connected by momentum vector $\mathbf{q} = \mathbf{M}_i$  for the 3 distinct M points as shown in Fig.~\ref{fig:nestedFSonefourth}. \textit{The situation is similar for $\nu =1/3$ and $\nu = 1/7$ but not for $\nu = 1/2$}. Perhaps, if the order parameter connects different parts of the Fermi surface, it could lead to an instability? Here I try to write a simple action describing the Fermi surface at fillings $\nu = 1/4$ and $\nu = 1/3$
+	
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%	
+	\subsection{$\nu = 1/4$}
+	
+	 As shown in Fig.~\ref{fig:nestedFSonefourth}, we have 6 patches shown in red. Let's consider a  bosonic field $\Phi(q) = (\phi_1(q),\phi_2(q),\phi_3(q))^T$ where $\phi_n(q)$ couples two patches labelled $(n,+)$ and $(n,-)$. Each component $\phi_n(q)$ carry frequency $q_0$ and momentum $ \mathbf{M}_n + \mathbf{q}$ where ${\mathbf{M}_n}$ are the 3 distinct M points. $\mathbf{M}_1 = \frac{4 \pi}{\sqrt{3} a_M} (0,1/2)$. $\mathbf{M}_2$ and $\mathbf{M}_3$ are obtained by rotating $\mathbf{M}_1$ $60^\circ$ and $120^\circ$ anti-clockwise respectively. The action reads 
+%%%%%%%%%%%%%%%%%%%%%%%%%	 
+\begin{align}
+	S_0 & = \sum_{n,\tau} \int \frac{d^3 k}{(2\pi)^3} \, \psi_{n,\tau}^\dagger(k)
+\left[ i\, k_0 - E_h^{n \tau}(\mathbf{k}) \right ] \psi_{n,\tau}(k) 
+	+ \frac{1}{2} \int \frac{d^3 q}{(2\pi)^3} 
+\left[ q_0^2 + c\,|\mathbf{q}|^2 \right ] \Phi^T(-q)\, \Phi(q)  \nn
+&	\quad + g_0 \sum_{n} \int \frac{d^3 k}{(2\pi)^3} 
+\int \frac{d^3 q}{(2\pi)^3} 
+\left[ \phi_n(q) \,\psi_{n,+}^\dagger(k+q) \,\psi_{n,-}(k)+ \text{h.c.} \right]
+\nn & \quad + \frac{u_0}{4!} \int \frac{d^3 k_1}{(2\pi)^3}
+ \int \frac{d^3 k_2} {(2\pi)^3} \int \frac{d^3 q}{(2\pi)^3} 
+ \sum_{n} \phi_n(k_1+q)\, \phi_n(k_2 -q) \,\phi_n(k_1) \,\phi_n(k_2)\,,
+\end{align} 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+where $n = 1,2,3$ and $\tau = +,-$ label the patches. We use $k = (k_0, \mathbf{k})$. The Fermi energy could be further expanded as $E^{n,\tau}_h(\mathbf{k})= v^{n,\tau} |k^{n,\tau}_{\perp}| $ where $v^{n,\tau}$ is the Fermi velocity and around the Fermi surface in each patch. Those are not parallel (perpendicular) to the $\mathbf{M}_n$ vectors but they can be obtained numerically. Schematically, we have something like Fig.~\ref{fig:nestedFSonefourth}(c) for each patch. Each patch is centered at the momentum $\mathbf{K}_0 = \pm \mathbf{M}_n / 2$ that lies on the Fermi surface. The Fermi surface has $C_3$ symmetry which means that the normal and parallel vectors in patches centered around momenta related by $C_3$ rotation (for example patch $(1,+)$ and $(3,+)$) are also related by $C_3$ rotation. This allows us to relate the different $E^{n,\tau}_h(\mathbf{k})$ to each other. In the following, we use a global coordinate system that is shown in Fig.~\ref{fig:nestedFSonefourth}, then we have the following expressions for the energies around the Fermi surface 
+\begin{align}
+E^{1,\pm}_h(\mathbf{k}) &= v_1 \,k_x \pm v_2 \,k_y \,,\quad
+E^{2,\pm}_h(\mathbf{k}) = \left(-\frac{v_1}{2}  + \frac{\sqrt{3}\,v_2}{2}  \right) k_x 
+\mp \left (-\frac{\sqrt{3}\, v_1}{2}  - \frac{v_2}{2} \right ) k_y \,, \nn
+E^{3,\pm}_h(\mathbf{k}) & = 
+\left (-\frac{v_1}{2}  - \frac{\sqrt{3}\, v_2}{2}  \right ) k_x 
+\pm \left (\frac{\sqrt{3}\,v_1}{2}  - \frac{v_2}{2}  \right ) k_y \,,
+\end{align}
+where $k_x$ and $k_y$ measure the momentum deviation from the Fermi surface. Hence, there are two parameters $v_1$ and $v_2$ that measure the Fermi velocity around one patch in the coordinate system we use. 
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{figure}[]
+\subfigure[]		
+{\includegraphics[width=0.3 \textwidth]{FSonefourth}}\quad
+\subfigure[]		
+{\includegraphics[width=0.3 \textwidth]{onethirdFS}}\quad
+\subfigure[]	
+{\includegraphics[width= 0.3 \textwidth]{patch}}
+\caption{Fermi surface at (a) $\nu = 1/4$ and (b) $\nu = 1/3$, connected by either 3 \textit{distinct} vectors $\mathbf{q} = \mathbf{M}_n$ for the 3 different M points, or 2 \textit{distinct} vectors $\mathbf{q} = \mathbf{K}_n$ for the 2 different K points. Subfigure (c) shows the momenta of a fermion at a hot spot.
+\label{fig:nestedFSonefourth}}
+\end{figure}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+In higher dimensions, the growth of the couplings becomes slower. Therefore we
+aim to tune the space dimension such that the balance between the slow growth of the couplings and the screening stabilizes the interacting theory at weak coupling. Here, we increase the
+co-dimension of the Fermi surface while fixing its dimension to be one. A mere increase of co-dimension of the Fermi surface introduces a nonlocality in the kinetic energy \cite{senthil-shankar}.
+In order to keep the locality of the theory, we introduce two-component spinors \cite{denis,ips-lww,ips-u1}, by combining fermion fields on opposite sides of the Fermi surface, such that
+\begin{align}
+\Psi_n = \left( \psi_{n,+}  \quad \psi_{n,-}\right)^T , \quad
+\bar \Psi_n =\Psi_n^\dagger\,\sigma_y \,.
+\end{align}
+
+	
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%	
+\subsection{$\nu = 1/3$}
+
+	The situation is similar for $\nu = 1/3$. We have two distinct $\mathbf{K}_{n}$ vectors that connect different patches then we have a bosonic field $\Phi(q) = (\phi_1(q),\phi_2(2))$ where $\phi_n(q)$ couples two patches labelled $(n,+)$ and $(n,-)$. Each component $\phi_n(q)$ carry frequency $q_0$ and momentum $\mathbf{K}_n + \mathbf{q}$ where $\mathbf{K}_1 = \frac{4 \pi} {3 \,\sqrt{3} \,a_M}(-1/2,\sqrt{3}/2)$ and $\mathbf{K}_2 = \frac{4 \pi}{3 \,\sqrt{3}\, a_M}(-1,0)$. The action is similar to the previous case 	
+\begin{align}
+	S_0 &= \sum_{n,\tau} \int \frac{d^3 k}{(2\pi)^3} \, \psi_{n,\tau}^\dagger(k)
+\left 	[ i\, k_0 - E_h^{n \tau}(\mathbf{k}) \right ] \psi_{n,\tau}(k) 
+	+ \frac{1}{2} \int \frac{d^3 q}{(2\pi)^3} \> [q_0^2 + c\,|\mathbf{q}|^2] \> 
+	\Phi^T(-q)\, \Phi(q)  \nn & \quad + g_0 
+\sum_{n} 
+	\int \frac{d^3 k}{(2\pi)^3} \int \frac{d^3 q}{(2\pi)^3} 
+\left[ 	\phi_n(q) \,\psi_{n,+}^\dagger(k+q) \,\psi_{n,-}(k)+ \text{h.c.} \right]
+\nn & \quad	+ \frac{u_0}{4!} \int \frac{d^3 k_1}{(2\pi)^3} \int \frac{d^3 k_2}{(2\pi)^3} \int \frac{d^3 q}{(2\pi)^3} \sum_{n}
+ \phi_n(k_1+q) \,\phi_n(k_2 -q) \,\phi_n(k_1)\, \phi_n(k_2)\,,
+\end{align} 
+where $n = 1,2$ and $\tau = +,-$ label the patches. The energy around the Fermi surface could be expanded like before. We obtain the following (To be added)
+
+ 
+	
+	
+		
+	
+	
+	
+	
+\subsection*{Intra-patch scattering}
+	Because of the long-range interactions, there are scattering processes within each patch (see Kang's notes). This will contribute the following to the action. 
+\begin{equation}
+	S_1 = g_1 \sum_{n,\tau} \int \frac{d^3 k_1}{(2\pi)^3} \int \frac{d^3 k_2}{(2\pi)^3} \int \frac{d^3 q}{(2\pi)^3} \psi_{n,\tau}^\dagger(k_1+q) \psi_{n,\tau}^\dagger(k_2-q) \psi_{n,\tau}(k_2)\psi_{n,\tau}(k_1)
+\end{equation}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Effective action}
+
+\begin{align}
+\label{eq:actionnfl}
+\mathcal{S} & = 
+ \sum_{s=\pm} \int \frac{d^3k} {(2\pi)^3}\,
+ \psi^{\dagger}_{s} (k) \left[ i\, k_0 + s\, p_\perp+p_\parallel^2  \right] \psi_s (k) 
++ \frac{1}{2}
+\int \frac{d^3 q} {(2\pi)^3} \, \phi(-q) \left( q_0^2 + c^2 \, {\mathbf q}^2 \right) \phi(q)
+\nn &
+\quad + g  \int \frac{d^3k} {(2\pi)^3} \int \frac{d^3 q} {(2\pi)^3} 
+\,\phi(q)  \left[  \psi^{\dagger}_+ (k+q) \, \psi_- (k)
++  \psi^{\dagger}_- (k) \, \psi_+ (k-q) \right ],
+\end{align}
+where $\phi(q)$ represents the real boson carrying frequency $q_0$ and momentum $ \mathbf Q +\mathbf q$, coupling the fermions on antipodal patches.
+Using the engineering dimensions $[\psi] =[\phi] = -\frac{7}{4} $, we get $[g] = 1/4$, which is
+relevant. Hence, a non-Fermi liquid is expected to emerge. The upper critical dimension will be $d_c=5/2$,
+just like for the critical Fermi surfaces in the Ising-nematic and transverse gauge field cases \cite{denis,ips-lee,ips-u1}.
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\bibliography{biblio}
+
+\end{document}
+
+ 
+

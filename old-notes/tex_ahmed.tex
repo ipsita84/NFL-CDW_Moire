@@ -1,0 +1,364 @@
+\documentclass[]{article}
+\usepackage[margin=0.5in]{geometry}
+\usepackage[latin1]{inputenc}
+\usepackage{amsmath}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{makeidx}
+\usepackage{graphicx}
+\usepackage{physics}
+\usepackage{hyperref}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{caption}
+\usepackage{subcaption}
+%opening
+\makeatletter
+\setlength{\@fptop}{0pt}
+\makeatother
+\title{Instabilities in TLG-hBN}
+\author{}
+\date{}
+\begin{document}
+
+\maketitle
+\section{Short summary of previous results}
+I start with the Moir\'e system trilayer graphene aligned with boron nitride. As discussed previously, the system exhibits a topological $C=3$ valence band and a topologically trivial $C = 0$ valence band obtained when switching the sign of the applied electric field.(see Fig.1 in \cite{chittari2019gate}). As shown before \cite{abouelkomsan2020particle}, when one projects Coloumb interactions onto this band and then expresses the Hamiltonian in terms of hole operators, we find Fermi liquid states at a range of fillings then the Fermi surface starts to disappear at lower electron filling as in the two leftmost columns in Fig.2 in \cite{abouelkomsan2020particle}, Explicitly, starting from the interaction Hamiltonian projected onto the band written in terms of electron operators $c_{\mathbf{k_i}}$ \begin{equation}
+	H = \sum_{\mathbf{k_1}\mathbf{k_2}\mathbf{k_3}\mathbf{k_4}} V_{\mathbf{k_1}\mathbf{k_2}\mathbf{k_3}\mathbf{k_4}} c^{\dagger}_{\mathbf{k_1}} c^{\dagger}_{\mathbf{k_2}} c_{\mathbf{k_3}} c_{\mathbf{k_4}}
+\end{equation} Upon a particle-hole transformation $c_{\mathbf{k}} \rightarrow d_{\mathbf{k}}^{\dagger}$, the Hamiltonian transforms as \begin{equation}
+H \rightarrow H = \sum_{k} E_h(\mathbf{k}) d_{\mathbf{k}}^{\dagger} d_{\mathbf{k}} +  \sum_{\mathbf{k_1}\mathbf{k_2}\mathbf{k_3}\mathbf{k_4}} V^{\ast}_{\mathbf{k_1}\mathbf{k_2}\mathbf{k_3}\mathbf{k_4}} d^{\dagger}_{\mathbf{k_1}} d^{\dagger}_{\mathbf{k_2}} d_{\mathbf{k_3}} d_{\mathbf{k_4}}
+\end{equation} with \begin{equation}
+E_h(\mathbf{k}) = \sum_{\mathbf{k}'} V_{\mathbf{k}' \mathbf{k} \mathbf{k}' \mathbf{k}} + V_{\mathbf{k} \mathbf{k}' \mathbf{k} \mathbf{k}'} - V_{\mathbf{k}' \mathbf{k} \mathbf{k} \mathbf{k}'} - V_{\mathbf{k} \mathbf{k}' \mathbf{k}' \mathbf{k}}
+\end{equation}
+It turns out that the electron occupation (I reserve $c_{\mathbf{k}}$ for electrons and $d_{\mathbf{k}}$ for holes), $n(\mathbf{k}) = \langle c^{\dagger}_{\mathbf{k}} c_{\mathbf{k}} \rangle $ in the ground state  correlates with $-E_h(\mathbf{k})$ in the way shown in the two leftmost columns of Fig.2 in \cite{abouelkomsan2020particle} which suggests that this interaction-driven quantity governs all the interacting physics, or at least a big portion of it, so we converted an purely interacting problem to a weakly interacting problem with the new dispersion $E_h(\mathbf{k})$ (I don't take into account the dispersion from the band itself since it's assumed to be very flat) so from now on, let's assume we have electrons with the following effective dispersion \begin{equation}
+	H_0 = \sum_{\mathbf{k}} -E_h(\mathbf{k}) c^\dagger_{\mathbf{k}} c_\mathbf{k}
+\end{equation}
+\section{Problem description}
+	We notice in the two leftmost columns ($C = 3$ and $C = 0$ cases) of Fig.2 in \cite{abouelkomsan2020particle} that the jump in $n(\mathbf{k})$ starts to disappear as the electron filling fraction $\nu$ starts to decrease. What happens there? Are those states still Fermi liquid states? or maybe there are some instabilities that drives the system into a new state? It would be nice if one could explain what happens there? Is there a quantum phase transition to a charge density wave? 
+\section{Some numerical calculations} 
+Motivated by \cite{wilhelm2021interplay}, I study the possibility of having charge density waves that correspond to commensurate enlargement of the unit cell. In our case, we have a triangular lattice. The possible commensurate enlargement at a number of fillings are shown in Fig.5.b in \cite{wilhelm2021interplay}. Our system is the same triangular lattice. To find out more, I calculate the static structure factor in the ground states that is defined as the Fourier transform of the density-density correlation function \begin{equation}
+	\chi(\mathbf{r}_i-\mathbf{r}_j) = \dfrac{1}{N_k}\sum_{\mathbf{q}} e^{i	\mathbf{q}\cdot(\mathbf{r}_i-\mathbf{r}_j)} S(\mathbf{q})
+\end{equation} with the static structure factor given by \begin{equation}
+S(\mathbf{q}) = \frac{1}{N_k} \langle\rho_{\mathbf{q}} \rho_{\mathbf{-q}} \rangle
+\end{equation} where $\rho_{\mathbf{q}}$ is the density operator. For a charge ordered state, we expect the structure constant to exhibit peaks at momenta corresponding to the respective enlargement of the unit cell. For liquid states, we expect the structure constant to be more smooth. In addition to the exact diagonalization calculations, I perform Hartree-Fock calculations that compare the energetics of a Fermi Liquid and a CDW ansatz. The derivation of the calculation is in the notes written by Kang. I generally find signatures of charge order that are stronger in the case of topologically trivial band $C = 0$
+	\begin{figure}[t!]
+	\begin{subfigure}[b]{0.3\textwidth}
+		\centering
+		\includegraphics[width=\textwidth]{scatteredplots/ED_C_0_a_3_b_0_c_0_d_9_U_-0.02.png}
+		\caption{}
+	\end{subfigure}
+	\hfill
+	\begin{subfigure}[b]{0.3\textwidth}
+		\centering
+		\includegraphics[width=\textwidth]{scatteredplots/n_kvsE_h_C_0_a_3_b_0_c_0_d_9_U_-0.02.png}
+		\caption{}
+	\end{subfigure}
+	\hfill
+	\begin{subfigure}[b]{0.3\textwidth}
+		\centering
+		\includegraphics[width=\textwidth]{scatteredplots/S(q)_C_0_a_3_b_0_c_0_d_9_U_-0.02.png}
+		\caption{}
+	\end{subfigure}
+	\caption{ED results at $\nu = 1/3$ for the $C=0$ band. (a) Many-body spectrum with the expected 3-fold degeneracy corresponding to the 3 possible charge configurations at $\nu = 1/3$ (b) $n(\mathbf{k})$ vs $-E_h(\mathbf{k})$ showing the clear correlation and the disappearance of a the Fermi surface (c) The static structure constant $S(\mathbf{q})$ showing peaks at the $\mathbf{K}$ points.}
+	\label{fig:onethirdTLG_hBNC0}
+\end{figure}
+\begin{figure}[t!]
+	\begin{subfigure}[b]{0.3\textwidth}
+		\centering
+		\includegraphics[width=\textwidth]{scatteredplots/ED_C_3_a_3_b_3_c_3_d_-6_U_0.02.png}
+		\caption{}
+	\end{subfigure}
+	\hfill
+	\begin{subfigure}[b]{0.3\textwidth}
+		\centering
+		\includegraphics[width=\textwidth]{scatteredplots/n_kvsE_h_C_3_a_3_b_3_c_3_d_-6_U_0.02.png}
+		\caption{}
+	\end{subfigure}
+	\hfill
+	\begin{subfigure}[b]{0.3\textwidth}
+		\centering
+		\includegraphics[width=\textwidth]{scatteredplots/S(q)_C_3_a_3_b_3_c_3_d_-6_U_0.02.png}
+		\caption{}
+	\end{subfigure}
+	\caption{ED results at $\nu = 1/3$ for the $C=3$ band. (a) Many-body spectrum without the expected 3-fold degeneracy (b) $n(\mathbf{k})$ vs $-E_h(\mathbf{k})$ showing the clear correlation and the disappearance of a the Fermi surface (c) The static structure constant $S(\mathbf{q})$ showing peaks at the $\mathbf{K}$ points.}
+	\label{fig:onethirdTLG_hBNC3}
+\end{figure}
+	\begin{figure}[t!]
+	\begin{subfigure}[b]{0.3\textwidth}
+		\centering
+		\includegraphics[width=\textwidth]{scatteredplots/onethird_HFC_3_density.png}
+		\caption{}
+	\end{subfigure}
+	\hfill
+	\begin{subfigure}[b]{0.3\textwidth}
+		\centering
+		\includegraphics[width=\textwidth]{scatteredplots/onethirdHF_C_3_S(q).png}
+		\caption{}
+	\end{subfigure}
+	\hfill
+	\begin{subfigure}[b]{0.3\textwidth}
+		\centering
+		\includegraphics[width=\textwidth]{scatteredplots/onethirdHF_C_3_n_kvsE_h.png}
+		\caption{}
+	\end{subfigure}
+	\caption{HF results for the $C=3$ band at $\nu = 1/3$. (a) The density $\rho(\mathbf{r})$ of the CDW Hartee-Fock ansatz. It's periodic with the new periodicity corresponding to tripling the unit cell. (b) The static structure constant $S(\mathbf{q})$ that shows clear peaks at the $\mathbf{K}$ points. (c) $n(\mathbf{k})$ of the Hartree Fock state vs $-E_h(\mathbf{k})$ showing the correlation between the two even at just the Hartree-Fock level. }
+	\label{fig:onethirdHarteeFockTLG_hBNC3}
+\end{figure}
+\subsection{$\nu = 1/3$} 
+For $\nu = 1/3$, we expect the structure factor to exhibit peaks at the $\mathbf{K}$ point of the Moir\'e Brillouin zone. For the $C = 0$, I find, from the ED, clear signatures of charge ordering for finite systems that are commensurate with the triangular lattice as shown in figure \ref{fig:onethirdTLG_hBNC0}. While for the $C=3$ band, the signatures are less clear from the ED. The peaks in the structure constant are less pronounced as shown in figure \ref{fig:onethirdTLG_hBNC3}. For this, we resort to a Hartree-Fock calculation for the $C=3$ band that shows that the CDW ansatz has lower energy than the Fermi Liquid ansatz.  The converging CDW ansatz clearly describes a CDW as shown in figure \ref{fig:onethirdHarteeFockTLG_hBNC3}. 
+	\begin{figure}[t!]
+	\begin{subfigure}[b]{0.3\textwidth}
+		\centering
+		\includegraphics[width=\textwidth]{scatteredplots/ED_C_0_a_2_b_2_c_4_-6_U_-0.02.png}
+		\caption{}
+	\end{subfigure}
+	\hfill
+	\begin{subfigure}[b]{0.3\textwidth}
+		\centering
+		\includegraphics[width=\textwidth]{scatteredplots/n_kvsE_h_C_0_a_2_b_2_c_4_-6_U_-0.02.png}
+		\caption{}
+	\end{subfigure}
+	\hfill
+	\begin{subfigure}[b]{0.3\textwidth}
+		\centering
+		\includegraphics[width=\textwidth]{scatteredplots/S(q)_C_0_a_2_b_2_c_4_-6_U_-0.02.png}
+		\caption{}
+	\end{subfigure}
+	\caption{ED results at $\nu = 1/4$ for the $C=0$ band. (a) Many-body spectrum with the expected 4-fold degeneracy corresponding to the 4 possible charge configurations at $\nu = 1/4$ (b) $n(\mathbf{k})$ vs $-E_h(\mathbf{k})$ showing the clear correlation and the disappearance of a the Fermi surface (c) The static structure constant $S(\mathbf{q})$ showing peaks at the 3 $\mathbf{M}$ points.}
+	\label{fig:onefourthTLG_hBNC0}
+\end{figure}
+\begin{figure}[t!]
+	\begin{subfigure}[b]{0.3\textwidth}
+		\centering
+		\includegraphics[width=\textwidth]{scatteredplots/ED_C_3_a_6_b_0_c_0_d_6_U_0.02.png}
+		\caption{}
+	\end{subfigure}
+	\hfill
+	\begin{subfigure}[b]{0.3\textwidth}
+		\centering
+		\includegraphics[width=\textwidth]{scatteredplots/n_kvsE_h_C_3_a_6_b_0_c_0_d_6_U_0.02.png}
+		\caption{}
+	\end{subfigure}
+	\hfill
+	\begin{subfigure}[b]{0.3\textwidth}
+		\centering
+		\includegraphics[width=\textwidth]{scatteredplots/S(q)_C_3_a_6_b_0_c_0_d_6_U_0.02.png}
+		\caption{}
+	\end{subfigure}
+	\caption{ED results at $\nu = 1/4$ for the $C=3$ band. (a) Many-body spectrum. There is an absence of a 4 fold degeneracy. The ground state lies in one of the the possible charge order configurations. (b) $n(\mathbf{k})$ vs $-E_h(\mathbf{k})$ showing the clear correlation and the disappearance of a the Fermi surface (c) The static structure constant $S(\mathbf{q})$ showing peaks at the 3 $\mathbf{M}$ points although not as pronounced as the topologically trivial case.}
+	\label{fig:onefourthTLG_hBNC3}
+\end{figure}
+\begin{figure}[t!]
+	\begin{subfigure}[b]{0.3\textwidth}
+		\centering
+		\includegraphics[width=\textwidth]{scatteredplots/onefourthHF_C_3_density.png}
+		\caption{}
+	\end{subfigure}
+	\hfill
+	\begin{subfigure}[b]{0.3\textwidth}
+		\centering
+		\includegraphics[width=\textwidth]{scatteredplots/onefourthHF_C_3_S(q).png}
+		\caption{}
+	\end{subfigure}
+	\hfill
+	\begin{subfigure}[b]{0.3\textwidth}
+		\centering
+		\includegraphics[width=\textwidth]{scatteredplots/onefourthHF_C_3_n_kvsE_h.png}
+		\caption{}
+	\end{subfigure}
+	\caption{HF results for the $C=3$ band at $\nu = 1/4$. (a) The density $\rho(\mathbf{r})$ of the CDW Hartee-Fock ansatz. It's periodic with the new periodicity corresponding to tripling the unit cell. (b) The static structure constant $S(\mathbf{q})$ that shows clear peaks at the $\mathbf{M}$ points. (c) $n(\mathbf{k})$ of the Hartree Fock state vs $-E_h(\mathbf{k})$ showing the correlation between the two even at just the Hartree-Fock level. }
+	\label{fig:onefourthHarteeFockTLG_hBNC3}
+\end{figure}
+\subsection{$\nu = 1/4$}
+	\begin{figure}[t!]
+	\begin{subfigure}[b]{0.3\textwidth}
+		\centering
+		\includegraphics[width=\textwidth]{scatteredplots/ED_C_0_a_2_b_4_c_6_d_-2_U_-0.02.png}
+		\caption{}
+	\end{subfigure}
+	\hfill
+	\begin{subfigure}[b]{0.3\textwidth}
+		\centering
+		\includegraphics[width=\textwidth]{scatteredplots/n_kvsE_h_C_0_a_2_b_4_c_6_d_-2_U_-0.02.png}
+		\caption{}
+	\end{subfigure}
+	\hfill
+	\begin{subfigure}[b]{0.3\textwidth}
+		\centering
+		\includegraphics[width=\textwidth]{scatteredplots/S(q)_C_0_a_2_b_4_c_6_d_-2_U_-0.02.png}
+		\caption{}
+	\end{subfigure}
+	\caption{ED results at $\nu = 1/7$ for the $C=0$ band. (a) Many-body spectrum with the expected 7-fold degeneracy corresponding to the 7 possible charge configurations at $\nu = 1/7$ on a $C_6$ symmetric finite lattice (b) $n(\mathbf{k})$ vs $-E_h(\mathbf{k})$ showing the clear correlation and the disappearance of a the Fermi surface (c) The static structure constant $S(\mathbf{q})$ showing peaks at 6 momenta related by $C_6$ symmetry}
+	\label{fig:oneseventhTLG_hBNC0}
+\end{figure}
+\begin{figure}[t!]
+	\begin{subfigure}[b]{0.3\textwidth}
+		\centering
+		\includegraphics[width=\textwidth]{scatteredplots/ED_C_3_a_2_b_4_c_6_d_-2_U_0.02.png}
+		\caption{}
+	\end{subfigure}
+	\hfill
+	\begin{subfigure}[b]{0.3\textwidth}
+		\centering
+		\includegraphics[width=\textwidth]{scatteredplots/n_kvsE_h_C_3_a_2_b_4_c_6_d_-2_U_0.02.png}
+		\caption{}
+	\end{subfigure}
+	\hfill
+	\begin{subfigure}[b]{0.3\textwidth}
+		\centering
+		\includegraphics[width=\textwidth]{scatteredplots/S(q)_C_3_a_2_b_4_c_6_d_-2_U_0.02.png}
+		\caption{}
+	\end{subfigure}
+	\caption{ED results at $\nu = 1/7$ for the $C=3$ band. (a) Many-body spectrum with the expected 7-fold degeneracy corresponding to the 7 possible charge configurations at $\nu = 1/7$ on a $C_6$ symmetric finite lattice although the gap is much less than the $C = 0$ case. (b) $n(\mathbf{k})$ vs $-E_h(\mathbf{k})$ showing the clear correlation and the disappearance of a the Fermi surface (c) The static structure constant $S(\mathbf{q})$ showing peaks at 6 momenta related by $C_6$ symmetry}
+	\label{fig:oneseventhTLG_hBNC3}
+\end{figure}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+For $\nu = 1/4$, we expect the structure factor to have peaks at the 3 $\mathbf{M}$ points in the Moir\'e Brillouin zone. Similar to $\nu = 1/3$ case, I get clearer signatures for the $ C = 0$ case than the $C = 3$ as shown in figures \ref{fig:onefourthTLG_hBNC0} and \ref{fig:onefourthTLG_hBNC3}. The Hartree Fock for $\nu = 1/4$ gives a CDW ground state similar to $\nu =1/3$ as shown in figure \ref{fig:onefourthHarteeFockTLG_hBNC3}.
+
+
+
+%At this filling, to have a unit cell that is four times as big as the original one (the green color in Fig.5.(a) in \cite{wilhelm2021interplay}), this implies that the static structure factor should display a peak at the three inequivalent M points in the Brillouin zone since the new lattice vectors are doubled in all directions therefore we need finite lattices with 3 M points to see if they support a charge density waves or not. Any finite lattice that could support $ \nu = 1/4 $ filling has to have at least one $M$ point. (\textcolor{red}{I think it comes from the fact that the number of momentum points $N_k$ has to be even}) I diagonalize a number of finite systems with both one M and 3 M points at this filling and look at a number of things 
+%\begin{enumerate}
+%	\item Ground state degeneracy: One would expect ideally a 4-fold ground state degeneracy where each ground state corresponds to one charge configuration on the enlarged lattice (an example of $\nu = 1/3$ is shown in Fig.5.(b) in \cite{wilhelm2021interplay}). I couldn't find any 4-fold ground state degeneracy on the finite systems that have 3 M points. This is no reason for a 4-fold ground state degeneracy on lattices with 1 M point only since such lattice is not commensurate with the charge density pattern \textcolor{red}{Does not having 4-fold ground state degeneracy rule out a CDW? } 
+%	\item Sensitivity of the ground state energy to the presence of 3 M points: I look if the ground state energy is sensitive (more specifically smaller) to the presence of 3 M points or not. This could indicate that a CDW is more energetically favorable. As shown in Fig.\ref{fig:onefourthesensitivty}, the systems that have 3 M points usually have lower energy but it seems that as the system size is increased (i.e, increasing $N_k$), it's becomes unclear. Compare this for example to Fig.9.(a) in \cite{wilhelm2021interplay} (\textcolor{red}{I need to add more systems})	
+%	\item Static structure factor: I look at the static structure factor peaks for systems that has 3 M points in Fig \ref{fig:combined3moneforth}. Generally, I notice peaks that the 3 M points but for some systems, they are not pronounced or the structure factor is larger at other momenta. It seems as the system size is increased (i.e $N_e$ is increased), the less pronounced the peaks are. I also look at the structure factor for systems with 1 M points in Fig \ref{fig:combined1moneforth}. There are some peaks sometimes but they don't correspond to any commensurate enlargement. 
+%	 \item Scaling of the static structure factor peaks: I look at how the peaks at the 3 M points in figure \ref{fig:combined3moneforth} scale as a function of the system size to see how pronounced they are and if they survive in the thermodynamic limit. This is shown in figure \ref{fig:onefourthpeaksensitivty}. As the system size is increased (i.e going from right to left), the peaks become less pronounced. Compare this with Fig.9.(c) in \cite{wilhelm2021interplay} where they have clear peaks. Perhaps this suggests that a CDW won't survive in the theromdynamic limit? (\textcolor{red}{I need to add more systems for a better conclusion})
+%	 \item 
+%	\end{enumerate}
+%	\subsubsection{Verdict at $\nu = 1/4$}
+%	At $\nu = 1/4$, it's hard to say from the numerics if a CDW could be stabilized. Given that the Fermi surface is nested, perhaps one could try to write a low energy theory and look at fixed points that might correspond to a CDW?
+	\subsection{$\nu = 1/7$}
+	For $\nu = 1/7$, there are two configurations corresponding the enlarged unit cell. The two configurations are related by an inversion (see figure 5 in \cite{wilhelm2021interplay}). We expect the static structure constant to have peaks at either§ 6 momenta related by $C_6$ symmetry or 12 momenta related by $D_6$ symmetry. Similar to $\nu = 1/3$ and $\nu = 1/4$, the signatures are clearer for the $C= 0$ case. But they are still apparent for the $C=3$ case as shown in figures \ref{fig:oneseventhTLG_hBNC0} and \ref{fig:oneseventhTLG_hBNC3}.
+	\subsection{$\nu = 1/2$}
+	At $\nu = 1/2$, there could be possible stripe phases but there was no signature for these phases in the numerics and the Hartree-Fock so far for both the $C = 0$ and the $C = 3$ cases. The HF calculation with a stripe ansatz converges to a Fermi liquid solution. 
+	\section{Verdict}
+	We find evidence for possible charge ordering at commensurate fillings for both $C=0$ and $C=3$ cases. The exact diagonalization evidence is more clear for the $C=0$ cases while it's not very apparent for the $C=3$ case but the Hartree Fock for the $C=3$ cases favours a charge density wave state over a Fermi liquid at $\nu = 1/3$ and $\nu = 1/4$.
+\begin{figure}[t!]
+	\centering
+	\begin{subfigure}[b]{0.3\textwidth}		
+		\includegraphics[width=\linewidth]{scatteredplots/FSonefourth.png}
+		\caption{$\nu = 1/4$}
+	\end{subfigure}
+	\begin{subfigure}[b]{0.28\textwidth}		
+	\includegraphics[width=\linewidth]{scatteredplots/onethirdFS.png}
+	\caption{$\nu = 1/3$}
+\end{subfigure}
+	\begin{subfigure}[b]{0.3\textwidth}	
+		\includegraphics[width=\linewidth]{scatteredplots/patch.png}
+		\caption{Around a patch}
+	\end{subfigure}
+	\caption{Fermi surface at $\nu = 1/4$ and $\nu = 1/3$ connected by either 3 \textit{distinct} vectors $\mathbf{q} = \mathbf{M}_n$ for the 3 different M points or 2 \textit{distinct} vectors $\mathbf{q} = \mathbf{K}_n$ for the 2 different K points.}
+	\label{fig:nestedFSonefourth}
+\end{figure}
+
+	\section{Action around the hot spots at $\nu = 1/4$ and $\nu = 1/3$}
+	
+	For $\nu = 1/4$, I noticed that the Fermi surface contours are connected by momentum vector $\mathbf{q} = \mathbf{M}_i$  for the 3 distinct M points as shown in figure \ref{fig:nestedFSonefourth}. \textit{The situation is similar for $\nu =1/3$ and $\nu = 1/7$ but not for $\nu = 1/2$}. Perhaps, if the order parameter connects different parts of the Fermi surface, it could lead to an instability? Here I try to write a simple action describing the Fermi surface at fillings $\nu = 1/4$ and $\nu = 1/3$
+	\subsection{The order parameter}
+	
+	A generic CDW represents a periodic modulation to the electronic density $\rho(\mathbf{r}) = \rho_0(\mathbf{r})  + \tilde{\rho}(\mathbf{r})$ with the additional density modulation $\tilde{\rho}(\mathbf{r})$ having non-zero Fourier components with respect to a set of momentum vectors $\{\mathbf{Q}_n\}$.\begin{equation}
+		\label{eq:density}
+	\tilde{\rho}(\mathbf{r}) = \sum_{n} e^{i \mathbf{Q}_n \cdot \mathbf{r}} \rho(\mathbf{Q}_n) 
+	\end{equation}
+	For example, for a CDW that quadruples the unit cell at filling $\nu = 1/4$, $\{\mathbf{Q}_n\}$ corresponds to the $\mathbf{M}$ vectors. The total CDW operator in momentum space could be represented then as 
+	\begin{equation}
+	\hat{\Phi} \sim \sum_{n} \hat{\phi}_n \sim \sum_{n} \sum_{\mathbf{k}} c^\dagger_{\mathbf{k} + \mathbf{Q}_n} c_{\mathbf{k}}
+	\end{equation} Then we can think of the CDW order parameter $\Phi \sim \langle \hat{\Phi} \rangle$ as having $n$ components $\phi_n \sim \langle \hat{\phi}_n \rangle$. A CDW corresponds to having non-zero $\phi_n \neq 0$ for all $n$.
+
+	\subsubsection{Real vs Complex}
+	The electronic density in equation \eqref{eq:density} is always real. Whether the order parameter $\phi_n$ is real or complex depends if $\mathbf{Q}_n$ and $-\mathbf{Q}_n$ are distinct momentum points or not. For the $\mathbf{M}$ points, $\mathbf{M}_n$ and $-\mathbf{M}_n$ are equivalent so $\rho(\mathbf{M}_n) = \rho(-\mathbf{M}_n)$ in equation \eqref{eq:density} and $\rho(-\mathbf{M}_n) = \rho^\ast(\mathbf{M}_n)$ so $\rho({\mathbf{M}_n})$ (and hence the order parameter) is real. This is not the case for the $\mathbf{K}$ points. Another way to see this is by taking the complex conjugate of $\phi$ \begin{equation}
+	\begin{aligned}
+		\phi_n = \sum_{\mathbf{k}} \langle c^\dagger_{\mathbf{k} + \mathbf{Q}_n} c_{\mathbf{k}} \rangle \\
+		\phi^\ast_n = \sum_{\mathbf{k}} \langle c^\dagger_{\mathbf{k}} c_{\mathbf{k} + \mathbf{Q}_n}  \rangle \\ 
+		\phi_n = \sum_{\mathbf{k}} \langle c^\dagger_{\mathbf{k} + 2 \mathbf{Q}_n} c_{\mathbf{k} + \mathbf{Q}_n} \rangle \\	
+	\end{aligned}
+	\end{equation}
+If $2 \mathbf{Q}_n = 0$ then one see that $\phi_n = \phi^\ast_n$ then the order parameter is real. $2 \mathbf{Q}_n = 0$ is always satisfied for the $\mathbf{M}$ points but not for the $\mathbf{K}$ points. So we conclude that for the $\nu = 1/4$, the order parameter is \textbf{real} and for $\nu = 1/3$, the order parameter is \textbf{complex}.
+	\subsection{Crystallographic symmetries}
+	The Landau Ginzburg action has to respect the crystallographic symmetries of the underlying lattice. The interaction Hamiltonian with spin and valley polarization assumed has $C_3$ symmetry. Combined with Moir\'e translation and assuming there are no reflections, this gives the wallpaper group $p3$. Under original lattice translations $T_{\mathbf{a}}$, the order parameter transforms as \begin{equation}
+		\label{symmetrytrans}
+	 T_{\mathbf{a}} : \phi_n \rightarrow e^{i \mathbf{Q}_n \cdot \mathbf{a}} \phi_n
+	\end{equation}
+If $\mathbf{Q}_n = \mathbf{M}_n $ then $e^{i \mathbf{Q}\cdot \mathbf{a}} = 1 \> \text{or} \> -1 $, since $\phi_n$ is real. This could be checked easily for the $\mathbf{M}$ vectors. For $\mathbf{Q}_n = \mathbf{K}_n$, $\phi_n$ is complex so the phase $e^{i \mathbf{Q}\cdot \mathbf{a}}$ is complex. As a consequence of the $C_3$ symmetry, cubic terms are allowed in the action. For the $\mathbf{M}$ vectors, there is only invariant combination under the transformation \eqref{symmetrytrans}. That is $\phi_1 \phi_2 \phi_3$ because $\mathbf{M}_1 + \mathbf{M}_2 + \mathbf{M}_3 = 0$. This is no longer the case for the $\mathbf{K}$ vectors. However $\phi_n^3$ (similarly $\phi^{\ast3})$ is invariant under lattice translation $T_{\mathbf{a}}$ since $e^{i 3\mathbf{K}_n\cdot \mathbf{a}} = 1$ for any lattice vector $\mathbf{a}$. 
+	
+	
+\subsection{$\nu = 1/4$}
+	
+	 As shown in figure \ref{fig:nestedFSonefourth}, we have 6 patches shown in red. Let's consider a  \textbf{real} bosonic field $\Phi(q) = (\phi_1(q),\phi_2(q),\phi_3(q))^T$ where $\phi_n(q)$ couples two patches labelled $(n,+)$ and $(n,-)$. Each component $\phi_n(q)$ carry frequency $q_0$ and momentum $ \mathbf{M}_n + \mathbf{q}$ where ${\mathbf{M}_n}$ are the 3 distinct M points. $\mathbf{M}_1 = \frac{4 \pi}{\sqrt{3} a_M} (0,1/2)$. $\mathbf{M}_2$ and $\mathbf{M}_3$ are obtained by rotating $\mathbf{M}_1$ $60^\circ$ and $120^\circ$ anti-clockwise respectively. I use the package ``INVARIANTS'' to generate all invaraint polynomials of the fields under the space group. The action reads 
+	\begin{multline}
+S_0 = \sum_{n,\tau} \int \frac{d^3 k}{(2\pi)^3} \psi_{n,\tau}^\dagger(k)(i k_0 - E_h^{n \tau}(\mathbf{k})) \psi_{n,\tau}(k) + \frac{1}{2} \int \frac{d^3 q}{(2\pi)^3} \> [q_0^2 + c|\mathbf{q}|^2] \> \sum_{n} \phi_n(-q) \phi_n(q) + \\ g_0 \sum_{n} \int \frac{d^3 k}
+{(2\pi)^3} \int \frac{d^3 q}{(2\pi)^3} \phi_n(q) \psi_{n,+}^\dagger(k+q) \psi_{n,-}(k)+ \text{c.c} + \frac{\lambda}{3!} 
+\int d\tau d^2 x \>
+ \phi_1\phi_2\phi_3 \\ + \frac{u_0}{4!} \int d\tau d^2 x  \> 
+ (\phi_1^2 + \phi_2^2 + \phi_3^2)^2 + \frac{u_1}{4!} 
+ \int d\tau d^2 x  (\phi_1^2 \phi_2^2 + \phi_2^2 \phi_3^2 
+ + \phi_1^2 \phi_3^2)
+\end{multline}
+ where $n = 1,2,3$ and $\tau = +,-$ label the patches. I use $k = (k_0, \mathbf{k})$. The Fermi energy could be further expanded as $E^{n,\tau}_h(\mathbf{k})= v^{n,\tau} |k^{n,\tau}_{\perp}| $ where $v^{n,\tau}$ is the Fermi velocity and around the Fermi surface in each patch. Those are not parallel (perpendicular) to the $\mathbf{M}_n$ vectors but they can be obtained numerically. Schematically, we have something like figure \ref{fig:nestedFSonefourth}(c) for each patch. Each patch is centered at the momentum $\mathbf{K}_0 = \pm \mathbf{M}_n / 2$ that lies on the Fermi surface. The Fermi surface has $C_3$ symmetry which means that the normal and parallel vectors in patches centered around momenta related by $C_3$ rotation (for example patch $(1,+)$ and $(3,+)$) are also related by $C_3$ rotation. This allows us to relate the different $E^{n,\tau}_h(\mathbf{k})$ to each other. In the following, I use a global coordinate system that is shown in figure \ref{fig:nestedFSonefourth}, then we have the following expressions for the energies around the Fermi surface 
+\begin{equation}
+	\begin{aligned}
+		E^{1,\pm}_h(\mathbf{k}) = v_1 k_x \pm v_2 k_y \\
+		E^{2,\pm}_h(\mathbf{k}) = (-\frac{1}{2} v_1 + \frac{\sqrt{3}}{2} v_2) k_x \mp (-\frac{\sqrt{3}}{2} v_1 - \frac{1}{2} v_2) k_y \\
+		E^{3,\pm}_h(\mathbf{k}) = (-\frac{1}{2} v_1 - \frac{\sqrt{3}}{2} v_2) k_x \pm (\frac{\sqrt{3}}{2} v_1 - \frac{1}{2} v_2) k_y 
+	\\
+	\end{aligned}
+\end{equation}
+where $k_x$ and $k_y$ measure the momentum deviation from the Fermi surface. So there are two parameters $v_1$ and $v_2$ that measure the Fermi velocity around one patch in the coordinate system I use. 
+
+
+
+	\subsection{$\nu = 1/3$}
+	The situation is similar for $\nu = 1/3$. We have two distinct $\mathbf{K}_{n}$ vectors that connect different patches then we have a bosonic field $\Phi(q) = (\phi_1(q),\phi_2(2))$ where $\phi_n(q)$ is a \textbf{complex} boson that couples two patches labelled $(n,+)$ and $(n,-)$. Each component $\phi_n(q)$ carry frequency $q_0$ and momentum $\mathbf{K}_n + \mathbf{q}$ where $\mathbf{K}_1 = \frac{4 \pi}{3 a_M}(-1/2,\sqrt{3}/2)$ and $\mathbf{K}_2 = \frac{4 \pi}{3 a_M}(-1,0)$. The action is similar to the previous case apart from the cubic terms	which are different and the bosons which are no longer real. 
+	\begin{multline}
+S_0 = \sum_{n,\tau} \int \frac{d^3 k}{(2\pi)^3} \psi_{n,\tau}^\dagger(k)(i k_0 - E_h^{n \tau}(\mathbf{k})) \psi_{n,\tau}(k) + \frac{1}{2} \int \frac{d^3 q}{(2\pi)^3} \> [q_0^2 + c|\mathbf{q}|^2] \sum_{n} \phi^\ast_n(-q) \phi_n(q) + \\ g_0 \sum_{n} \int \frac{d^3 k}{(2\pi)^3} \int \frac{d^3 q}{(2\pi)^3} \phi_n(q) \psi_{n,+}^\dagger(k+q) \psi_{n,-}(k)+ \text{c.c} + \frac{\lambda}{3!} \int d\tau d^2 x \> (\phi_1^3 + \phi_2^3 + \phi_1^{\ast 3} + \phi_2^{\ast 3} ) \\ + \frac{u_0}{4!} \int d\tau d^2 x  \> (|\phi_1|^4 + |\phi_2|^4) + \frac{u_1}{4!} \int d\tau d^2 x  |\phi_1|^2 |\phi_2|^2 
+\end{multline} where $n = 1,2$ and $\tau = +,-$ label the patches. The energy around the Fermi surface could be expanded like before. We obtain the following 
+
+	\begin{equation}
+	\begin{aligned}
+	E^{1,\pm}_h(\mathbf{k}) = v_1 k_x \pm v_2 k_y \\
+	E^{2,\pm}_h(\mathbf{k}) = (-\frac{1}{2} v_1 + \frac{\sqrt{3}}{2} v_2) k_x \mp (-\frac{\sqrt{3}}{2} v_1 - \frac{1}{2} v_2) k_y \\
+	\\
+	\end{aligned}
+	\end{equation}
+
+ 
+	\subsection*{Intra-patch scattering}
+	Because of the long-range interactions, there are scattering processes within each patch (see Kang's notes). This will contribute the following to the action. 
+\begin{equation}
+	S_1 = g_1 \sum_{n,\tau} \int \frac{d^3 k_1}{(2\pi)^3} \int \frac{d^3 k_2}{(2\pi)^3} \int \frac{d^3 q}{(2\pi)^3} \psi_{n,\tau}^\dagger(k_1+q) \psi_{n,\tau}^\dagger(k_2-q) \psi_{n,\tau}(k_2)\psi_{n,\tau}(k_1)
+\end{equation}
+\section{One loop RG}
+\begin{figure}[t!]
+	\centering
+	\includegraphics[width=0.7\linewidth]{scatteredplots/rgdiagrams}
+	\caption{}
+	\label{fig:rgdiagrams}
+\end{figure}
+
+In this section, we provide a simple one loop RG calculation based on the hotspot model for filling $1/3$ and $1/4$ as a proof of concept that CDW instabilities could arise provided the existence of some degree of nesting between the hotspots. To proceed, let's set up the notation. We are concerned with a \textit{spinless} Fermi surface that has a number of hotspots. Let's denote them by $\alpha$. The choice of a set of hotspots is justified by the existence of certain \textit{commensurate} momenta $\mathbf{Q}$ that connect those hotspots. \textbf{We assume that there is a degree of nesting between the hotspots.} Otherwise, all the coupling constants between the hotspots will flow to zero and the Fermi liquid is stable. From the numerics, we notice that the Fermi surface is not perfectly nested and there is some degree of deviation from perfect nesting that needs to be quantified. Assuming partial nesting, this still means that the particle-hole susceptibility $\chi^{\rm ph}(\omega,\mathbf{Q})$ has a logarithmic divergence in the limit $\omega \rightarrow 0$ within a range  of energies $\Lambda_0 \leq \omega \leq \Lambda$ where $\Lambda$ is the RG cutoff and $\Lambda_0$ is a lower cutoff associated with deviation from perfect nesting. This is discussed in some detail in \cite{PhysRevX.8.041041}. In our case, we have multiple scattering processes between the hotspots. I schematically show them in figure \ref{fig:rgdiagrams} for a Fermi surface with a number of hotspots. The vertices $g_1$, $g_2$ and $g_3$ are the standard scattering processes corresponding to intra and inter patch interactions. Vertices $g_4$ and $g_5$ are exotic scattering processes that \textit{generally} don't conserve momentum. \textit{However}, for special momenta $\mathbf{Q}$, they are in principle allowed?. For example, if $\mathbf{Q} = \mathbf{M}_i$, then $g_4$ scattering conserves momenta since $2 \> \mathbf{M}_i = 0$ for all the $\mathbf{M}$ points. Similarly, process $g_5$ is allowed if $\mathbf{Q} = \mathbf{K}_i$ because $\mathbf{K}_1 + \mathbf{K}_2 = 0$. For simplicity, we will consider only $g_2$,$g_3$ and $g_4$ since $g_5$ involves more than two hotspots and $g_1$ RG flow is controlled by $\chi^{\rm ph}(\omega,0)$ which we assume to be non-divergent. The one loops diagrams are given by \ref{fig:oneloopdiagrams}. The first diagram contributes to the particle-particle susceptibility which is irrelevant for CDW order but might be important for superconducting instabilities but we neglect this scenario here. We then have the following set of RG equation 
+\begin{equation}
+	\begin{aligned}
+		\frac{dg_2}{dy} = \sum_{i}\frac{d\chi(\mathbf{Q}_i)}{dy}(g_2^2 + g_4^2) \\
+		\frac{dg_3}{dy} = \sum_{i}\frac{d\chi(\mathbf{Q}_i)}{dy}(g_2 g_3 - g_3^2) \\
+		\frac{dg_4}{dy} = \sum_{i}\frac{d\chi(\mathbf{Q}_i)}{dy}(2 g_2 g_4)		
+	\end{aligned}
+\end{equation}
+where $y$ is the RG scale. A key requirement is $\frac{d\chi(\mathbf{Q}_i)}{dy}$ is nearly constant. This is satisfied for the case of perfect nesting. We assume it's the case here also. We are interested in CDW instabilites. To find the relevant CDW channel, we start from the Hamiltonian written in terms of $g_2$,$g_3$ and $g_4$\begin{equation}
+	H \sim g_2 \psi^\dagger_{\alpha_1} \psi^\dagger_{\alpha_2} \psi_{\alpha_2} \psi_{\alpha_1} + g_3 \psi^\dagger_{\alpha_2} \psi^\dagger_{\alpha_1} \psi_{\alpha_2} \psi_{\alpha_1} + g_4 \psi^\dagger_{\alpha_2} \psi^\dagger_{\alpha_2} \psi_{\alpha_1} \psi_{\alpha_1}
+\end{equation} with $\alpha_1 \neq \alpha_2$. We then do a particle-hole mean field decomposition. The CDW order parameter is given by $\langle \psi^\dagger_{\alpha_1} \psi_{\alpha_2} \rangle$ so we get for the interaction strength corresponding to a CDW channel \begin{equation}
+V_{\rm CDW} = -2 g_2 + 2 g_3
+\end{equation} 
+So a CDW instability corresponds to the case where $g_2 > g_3$. We then analyze the two different cases for $\nu = 1/3$ and $\nu =1/4$ \subsection{$\nu = 1/3$}
+For $\nu = 1/3$, process $g_4$ doesn't conserve momentum so we set $g_4 = 0$. By looking at the equations for $g_2$ and $g_3$, one deduces that $g_2 > g_3$ therefore this is a possible CDW instability. 
+\subsection{$\nu = 1/4$}
+For $\nu = 1/4$, $g_4$ is non-zero. Then we need to solve 3 equations instead. However, one can still see that $g_2 > g_3$ so the CDW instability is also possible. 
+\begin{figure}
+	\centering
+	\includegraphics[width=0.7\linewidth]{scatteredplots/oneloopdiagrams}
+	\caption{}
+	\label{fig:oneloopdiagrams}
+\end{figure}
+
+
+
+\bibliography{biblio.bib}
+\end{document}
